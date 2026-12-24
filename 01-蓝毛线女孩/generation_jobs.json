@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.0",
+  "owner": "girl-master",
+  "character": "蓝毛线女孩 (Blue Yarn Girl / G)",
+  "version": "v1.0",
+  "canonical_anchor_white": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png",
+  "canonical_anchor_rgba": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-RGBA.png",
+  "canonical_anchor_flow_media_name": "G-正面基准-白底.png",
+  "output_root": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩",
+  "generation_defaults": {
+    "model_preference": "Nano Banana 3",
+    "resolution": "2K",
+    "aspect_ratio": "1:1",
+    "background": "#FFFFFF",
+    "watermark": false,
+    "post_process_owner": "girl-master"
+  },
+  "execution_notes": "GATE 1 FIRST: Generate jobs with stage='gate1_views' (G-VIEW-04 04-背面 and G-VIEW-02 02-左前45度) FIRST and notify @girl-master immediately for visual structural verification before generating stage='gate2_views' (G-VIEW-03, G-VIEW-05, G-VIEW-06). Jobs in stage='expressions_gaze_visemes' and stage='poses' anchor directly to G-正面基准-白底.png and may proceed immediately after Gate 1 (or in parallel if batched). Always attach G-正面基准-白底.png as the primary character reference image. NEVER horizontally mirror any output.",
+  "common_negative_prompt": "hair, bangs, hair strands, hat brim, hair clip, extra bun, ribbon, bow, zipper, buttons, glossy plastic PVC skin, oily highlights, huge sparkly anime eyes, wide laughing mouth, visible teeth, grin, extra characters, pink cat, red yarn, color drift away from cobalt blue #0150E6, extra limbs, distorted fingers, chair, stool, physical box, props, floor clutter, colored background, gray gradient background, vignette, text, watermark, signature, split panels, multiple views in one image, cropped head or feet, horizontal mirror flip",
+  "canonical_copies_already_done": [
+    "01-六视图/01-正面-白底.png",
+    "02-表情视线与口型/01-默认静听-白底.png",
+    "02-表情视线与口型/视线-正看-白底.png",
+    "02-表情视线与口型/口型-V0-闭唇-白底.png",
+    "03-高频动作/01-自然静立-白底.png"
+  ],
+  "jobs": [
+    {
+      "id": "G-VIEW-04",
+      "order": 1,
+      "stage": "gate1_views",
+      "priority": "P0-Gate1",
+      "category": "01-六视图",
+      "name": "04-背面",
+      "orientation": "back",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/01-六视图/04-背面-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference image of the stylized 3D collectible designer-toy Blue Yarn Girl, render her exact 180-degree BACK VIEW standing upright centered at the exact same scale, proportion (1.85-head-tall), and ground line on a pure solid seamless #FFFFFF studio white background. She is facing strictly away from the camera. Head back: a complete voluminous spherical ball made entirely of thick chunky twisted cobalt-blue (#0150E6) multi-ply wool yarn strands crisscrossing naturally into a clean continuous woven closure across the entire back of the head—absolutely NO face visible, NO hair, NO bangs, NO bun, NO ribbon, NO hole. CRITICAL 3D DETAIL: her single tiny curled loose cobalt-blue yarn strand (attached on the character's upper-left crown, seen at upper-right in front view) now sticks up cleanly at the UPPER-LEFT silhouette of the head in this back view. Body back: back of the short matte warm-peach porcelain neck (#F6C4AE), slender matte porcelain arms resting naturally down at her sides with hands slightly angled out matching the reference silhouette, back of the matching cobalt-blue chunky twisted wool cross-wrapped mini-dress closing cleanly in continuous diagonal crossed wool wraps across the back (NO zipper, NO buttons, NO ribbons), slender matte porcelain legs, and the back heels of her pair of cobalt-blue chunky ribbed knit ankle boots standing side by side on the white studio floor. Soft even museum-grade studio lighting, crisp tactile spun-wool fiber texture, subtle soft contact shadow only directly under the boot heels. Single centered full-body figure, generous pure white margin on all four sides."
+    },
+    {
+      "id": "G-VIEW-02",
+      "order": 2,
+      "stage": "gate1_views",
+      "priority": "P0-Gate1",
+      "category": "01-六视图",
+      "name": "02-左前45度",
+      "orientation": "noseScreenL",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/01-六视图/02-左前45度-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference image of the stylized 3D collectible designer-toy Blue Yarn Girl, render her exact FRONT-LEFT 45-DEGREE THREE-QUARTER VIEW standing upright centered at the exact same scale, proportion (1.85-head-tall), and ground line on a pure solid seamless #FFFFFF studio white background. Her entire body, head, nose, gaze, and boots are rotated 45 degrees so her face and nose point toward SCREEN LEFT. Keep 100% identical character DNA: oversized spherical ball head made purely of thick chunky twisted cobalt-blue (#0150E6) multi-ply wool yarn with NO hair and NO bangs; her single tiny curled loose cobalt-blue yarn strand (on the character's upper-left head) rotates slightly forward and sits clearly visible at the upper-right crown of the yarn ball. Matte warm porcelain-peach skin (#F6C4AE) with soft peach cheek blush (#EAA38D), thin soft light-brown brows, both calm half-lidded almond eyes with cool slate-blue irises (#6994C9) and crisp black upper lash lines looking steadily toward screen left, tiny soft button nose in clean 3/4 profile pointing toward screen left, tiny closed neutral inverted-v mouth. Matching cobalt-blue chunky twisted wool cross-wrapped sleeveless mini-dress, slender matte porcelain arms resting naturally at her sides in 3/4 perspective, slender matte legs, and cobalt-blue chunky ribbed knit ankle boots turned 45 degrees toward screen left. Soft even studio lighting, rich tactile wool fibers, matte ceramic skin with zero oily shine, single centered full-body figure with generous pure white margin on all sides."
+    },
+    {
+      "id": "G-VIEW-03",
+      "order": 3,
+      "stage": "gate2_views",
+      "priority": "P1-Views",
+      "category": "01-六视图",
+      "name": "03-左侧90度",
+      "orientation": "noseScreenL",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png",
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/01-六视图/02-左前45度-白底.png",
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/01-六视图/04-背面-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/01-六视图/03-左侧90度-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference images of the stylized 3D collectible designer-toy Blue Yarn Girl, render her exact 90-DEGREE PURE SIDE PROFILE VIEW facing strictly toward SCREEN LEFT, standing upright centered at the exact same scale, height, and ground line on a pure solid seamless #FFFFFF studio white background. Strict side silhouette facing left: oversized round spherical cobalt-blue (#0150E6) chunky twisted wool yarn ball head wrapping deeply around the top and back of her head (NO hair, NO bangs); the single tiny curled loose cobalt-blue yarn strand (anchored on the character's upper-left head, facing the camera side) sticks up neatly near the upper-top crown of the yarn ball. Her matte warm porcelain face (#F6C4AE) sits recessed cleanly inside the front opening of the yarn ball in pure profile facing screen left: gentle forehead, tiny cute button nose pointing strictly left, one calm half-lidded almond eye with cool slate-blue iris (#6994C9) and crisp black upper eyelash line looking straight left, soft peach blush on cheek, tiny closed neutral lips. Matching cobalt-blue chunky twisted wool cross-wrapped mini-dress in side profile, slender matte porcelain left arm resting straight and naturally down along the side of the dress, slender matte legs and cobalt-blue chunky ribbed knit ankle boots standing straight in pure profile facing screen left. Even soft studio lighting, pure #FFFFFF seamless background, generous white margin on all sides."
+    },
+    {
+      "id": "G-VIEW-05",
+      "order": 4,
+      "stage": "gate2_views",
+      "priority": "P1-Views",
+      "category": "01-六视图",
+      "name": "05-右前45度",
+      "orientation": "noseScreenR",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png",
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/01-六视图/04-背面-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/01-六视图/05-右前45度-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference images of the stylized 3D collectible designer-toy Blue Yarn Girl, render her exact FRONT-RIGHT 45-DEGREE THREE-QUARTER VIEW standing upright centered at the exact same scale, proportion (1.85-head-tall), and ground line on a pure solid seamless #FFFFFF studio white background. Her entire body, head, nose, gaze, and boots are rotated 45 degrees so her face and nose point toward SCREEN RIGHT. Keep 100% identical character DNA: oversized spherical ball head made purely of thick chunky twisted cobalt-blue (#0150E6) multi-ply wool yarn with NO hair and NO bangs. CRITICAL 3D ASYMMETRY (DO NOT MIRROR): her single tiny curled loose cobalt-blue yarn strand is permanently attached on the character's upper-left head, so as she turns 45 degrees toward screen right it stays on the FAR UPPER-RIGHT silhouette edge of the yarn ball (slightly foreshortened toward the right-back contour—NEVER on the screen-left side!). Matte warm porcelain-peach skin (#F6C4AE) with soft peach cheek blush (#EAA38D), thin soft light-brown brows, both calm half-lidded almond eyes with cool slate-blue irises (#6994C9) and crisp black upper lash lines looking steadily toward screen right, tiny button nose pointing toward screen right, tiny closed neutral inverted-v mouth. Matching cobalt-blue chunky twisted wool cross-wrapped sleeveless mini-dress, slender matte porcelain arms resting naturally at her sides in 3/4 perspective, slender matte legs, and cobalt-blue chunky ribbed knit ankle boots turned 45 degrees toward screen right. Soft even studio lighting, pure #FFFFFF background, generous white margin on all sides."
+    },
+    {
+      "id": "G-VIEW-06",
+      "order": 5,
+      "stage": "gate2_views",
+      "priority": "P1-Views",
+      "category": "01-六视图",
+      "name": "06-右侧90度",
+      "orientation": "noseScreenR",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png",
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/01-六视图/05-右前45度-白底.png",
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/01-六视图/04-背面-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/01-六视图/06-右侧90度-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference images of the stylized 3D collectible designer-toy Blue Yarn Girl, render her exact 90-DEGREE PURE SIDE PROFILE VIEW facing strictly toward SCREEN RIGHT, standing upright centered at the exact same scale, height, and ground line on a pure solid seamless #FFFFFF studio white background. Strict side silhouette facing right: oversized round spherical cobalt-blue (#0150E6) chunky twisted wool yarn ball head wrapping deeply around the top and back of her head (NO hair, NO bangs). CRITICAL 3D ASYMMETRY (DO NOT MIRROR): since her single tiny curled loose cobalt-blue yarn strand is on the character's far (left) upper crown, in this right-facing profile only a subtle tiny curled tip peeks just behind the upper-top crown contour—never sticking out on the near cheek side. Her matte warm porcelain face (#F6C4AE) sits recessed cleanly inside the front opening of the yarn ball in pure profile facing screen right: gentle forehead, tiny cute button nose pointing strictly right, one calm half-lidded almond eye with cool slate-blue iris (#6994C9) and crisp black upper lash line looking straight right, soft peach blush on cheek, tiny closed neutral lips. Matching cobalt-blue chunky twisted wool cross-wrapped mini-dress in side profile, slender matte porcelain right arm resting naturally down along the side of the dress, slender matte legs and cobalt-blue chunky ribbed knit ankle boots standing straight in pure profile facing screen right. Even soft studio lighting, pure #FFFFFF seamless background, generous white margin on all sides."
+    },
+    {
+      "id": "G-EXP-02",
+      "order": 6,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Expr",
+      "category": "02-表情视线与口型",
+      "name": "02-注意",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/02-注意-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Exact camera-locked edit of the attached front-view reference image of the Blue Yarn Girl on a pure solid #FFFFFF background. Keep her entire body, standing pose, cobalt-blue chunky twisted wool yarn ball head (#0150E6), single tiny curled blue yarn strand at upper-right, matte warm porcelain skin (#F6C4AE), cobalt-blue wrapped yarn mini-dress, arms, legs, and knit ankle boots 100% identical in position, scale, and lighting. Change ONLY her facial expression to subtle quiet ATTENTIVENESS ('注意'): lift her upper eyelids slightly (~15% more open than default, still refined calm almond shape, never cartoon wide eyes), raise her thin light-brown eyebrows very subtly in poised alertness, direct her cool slate-blue irises (#6994C9) sharply and attentively forward with subtle alert poise, keeping her tiny closed neutral inverted-v mouth unchanged. Restrained, composed designer-toy micro-expression, pure #FFFFFF white background."
+    },
+    {
+      "id": "G-EXP-03",
+      "order": 7,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Expr",
+      "category": "02-表情视线与口型",
+      "name": "03-疑惑",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/03-疑惑-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Exact camera-locked edit of the attached front-view reference image of the Blue Yarn Girl on a pure solid #FFFFFF background. Keep her standing body, scale, ground line, cobalt-blue chunky twisted wool yarn ball head (#0150E6, NO hair/bangs), single tiny curled blue yarn tip at upper-right, matte porcelain skin (#F6C4AE), cobalt-blue wrapped mini-dress, slender arms, legs, and knit ankle boots 100% faithful to the reference. Change ONLY her head poise and expression to subtle quiet CURIOSITY / PUZZLEMENT ('疑惑'): tilt her oversized yarn ball head gently ~4 degrees clockwise (slightly toward screen right, with the tiny upper-right blue yarn tip tilting naturally with the head), raise her character-left eyebrow (screen right) subtly a hair higher than the other in a quiet quizzical asymmetry, slightly narrow her calm half-lidded slate-blue eyes (#6994C9) in thoughtful curiosity, and keep her tiny closed mouth subtly pursed in a restrained questioning expression. No exaggerated cartoon face, pure #FFFFFF white studio background."
+    },
+    {
+      "id": "G-EXP-04",
+      "order": 8,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Expr",
+      "category": "02-表情视线与口型",
+      "name": "04-专注",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/04-专注-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Exact camera-locked edit of the attached front-view reference image of the Blue Yarn Girl on a pure solid #FFFFFF background. Keep her entire body, standing pose, exact scale, cobalt-blue chunky twisted wool yarn ball head (#0150E6, NO hair/bangs), single tiny curled blue yarn strand at upper-right, matte porcelain skin (#F6C4AE), cobalt-blue wrapped yarn mini-dress, arms, legs, and knit ankle boots 100% identical in position and lighting. Change ONLY her facial expression to calm deep FOCUS / CONCENTRATION ('专注'): draw her thin light-brown eyebrows very slightly lower and flatter in serene intent concentration (calm and analytical, NOT angry), lower her upper eyelids ~12% into a steady focused half-lidded gaze with cool slate-blue irises (#6994C9) locked intently slightly downward-forward as if carefully inspecting a detail, and keep her tiny closed neutral lips composed and firm. Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-EXP-05",
+      "order": 9,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Expr",
+      "category": "02-表情视线与口型",
+      "name": "05-发现",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/05-发现-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Exact camera-locked edit of the attached front-view reference image of the Blue Yarn Girl on a pure solid #FFFFFF background. Keep her entire body, standing pose, exact scale, cobalt-blue chunky twisted wool yarn ball head (#0150E6, NO hair/bangs), single tiny curled blue yarn strand at upper-right, matte warm porcelain skin (#F6C4AE), cobalt-blue wrapped yarn mini-dress, arms, legs, and knit ankle boots 100% identical in position and lighting. Change ONLY her facial expression to quiet 'DISCOVERY / AHA WONDER' ('发现'): softly lift her light-brown eyebrows in quiet fascination, gently open her almond eyelids ~20% more with a crisp tiny natural pinpoint studio light reflection in her cool slate-blue irises (#6994C9) (restrained collectible realism, NOT huge anime sparkles), and gently part her tiny lips into a very small delicate soft 'oh' oval (~3mm, NO visible teeth, NO big gasp). Subtle lively peach cheek blush (#EAA38D), pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-EXP-06",
+      "order": 10,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Expr",
+      "category": "02-表情视线与口型",
+      "name": "06-闭眼",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/06-闭眼-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Exact camera-locked edit of the attached front-view reference image of the Blue Yarn Girl on a pure solid #FFFFFF background. Keep her entire body, standing pose, exact scale, cobalt-blue chunky twisted wool yarn ball head (#0150E6, NO hair/bangs), single tiny curled blue yarn strand at upper-right, matte porcelain skin (#F6C4AE), cobalt-blue wrapped yarn mini-dress, arms, legs, and knit ankle boots 100% identical in position and lighting. Change ONLY her eyes and brows to a serene, peaceful CLOSED-EYES expression ('闭眼'): both eyelids smoothly and gently closed with refined softly downward-curved crisp black lash lines resting gracefully over her matte porcelain cheeks, eyebrows softly relaxed, tiny mouth closed in calm serene composure (savoring a quiet thought). Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-GAZE-L",
+      "order": 11,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Rig",
+      "category": "02-表情视线与口型",
+      "name": "视线-左看",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/视线-左看-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Strictly pixel-locked eye-gaze edit of the attached front-view reference image of the Blue Yarn Girl on pure #FFFFFF white background. Keep her head angle, yarn ball, tiny upper-right blue yarn tip, eyebrows, eyelid aperture, nose, tiny closed inverted-v mouth, body, dress, arms, legs, boots, lighting, and exact scale 100% IDENTICAL and UNMOVED. Change ONLY the position of her irises and pupils inside both half-lidded eyes: shift both cool slate-blue irises (#6994C9) and dark pupils smoothly to the SCREEN-LEFT corners of her eyes so she is calmly glancing toward SCREEN LEFT, leaving clean opaque white sclera visible on the screen-right half of each eye. Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-GAZE-R",
+      "order": 12,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Rig",
+      "category": "02-表情视线与口型",
+      "name": "视线-右看",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/视线-右看-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Strictly pixel-locked eye-gaze edit of the attached front-view reference image of the Blue Yarn Girl on pure #FFFFFF white background. Keep her head angle, yarn ball, tiny upper-right blue yarn tip, eyebrows, eyelid aperture, nose, tiny closed inverted-v mouth, body, dress, arms, legs, boots, lighting, and exact scale 100% IDENTICAL and UNMOVED. Change ONLY the position of her irises and pupils inside both half-lidded eyes: shift both cool slate-blue irises (#6994C9) and dark pupils smoothly to the SCREEN-RIGHT corners of her eyes so she is calmly glancing toward SCREEN RIGHT, leaving clean opaque white sclera visible on the screen-left half of each eye. Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-GAZE-U",
+      "order": 13,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Rig",
+      "category": "02-表情视线与口型",
+      "name": "视线-上看",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/视线-上看-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Strictly pixel-locked eye-gaze edit of the attached front-view reference image of the Blue Yarn Girl on pure #FFFFFF white background. Keep her head angle, yarn ball, tiny upper-right blue yarn tip, eyebrows, nose, tiny closed inverted-v mouth, body, dress, arms, legs, boots, lighting, and exact scale 100% IDENTICAL and UNMOVED. Change ONLY her eye gaze inside both half-lidded eyes: shift both cool slate-blue irises (#6994C9) and dark pupils cleanly UPWARD toward her upper lash line so she is calmly glancing UPWARD, showing a clean crescent of opaque white sclera below each iris. Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-GAZE-D",
+      "order": 14,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Rig",
+      "category": "02-表情视线与口型",
+      "name": "视线-下看",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/视线-下看-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Strictly pixel-locked eye-gaze edit of the attached front-view reference image of the Blue Yarn Girl on pure #FFFFFF white background. Keep her head angle, yarn ball, tiny upper-right blue yarn tip, eyebrows, nose, tiny closed inverted-v mouth, body, dress, arms, legs, boots, lighting, and exact scale 100% IDENTICAL and UNMOVED. Change ONLY her eye gaze: shift both cool slate-blue irises (#6994C9) and dark pupils cleanly DOWNWARD toward her lower eyelids, with the upper eyelids relaxing slightly lower by ~1.5mm to naturally follow the downward gaze. Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-BLINK-HALF",
+      "order": 15,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Rig",
+      "category": "02-表情视线与口型",
+      "name": "眨眼-半闭",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/眨眼-半闭-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Strictly pixel-locked mid-blink animation frame of the attached front-view reference image of the Blue Yarn Girl on pure #FFFFFF white background. Keep her head, yarn ball, tiny upper-right blue yarn tip, eyebrows, nose, tiny closed inverted-v mouth, body, dress, arms, legs, boots, lighting, and exact scale 100% IDENTICAL and UNMOVED. Change ONLY her upper eyelids: lower both matte porcelain upper eyelids halfway down (~55% closed mid-blink frame), with the crisp dark-black upper lash lines sweeping smoothly across the middle of the slate-blue irises (#6994C9), leaving only a narrow lower sliver of blue iris and white sclera visible. Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-BLINK-FULL",
+      "order": 16,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Rig",
+      "category": "02-表情视线与口型",
+      "name": "眨眼-全闭",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/眨眼-全闭-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Strictly pixel-locked full-blink animation frame of the attached front-view reference image of the Blue Yarn Girl on pure #FFFFFF white background. Keep her head, yarn ball, tiny upper-right blue yarn tip, eyebrows, nose, tiny closed inverted-v mouth, body, dress, arms, legs, boots, lighting, and exact scale 100% IDENTICAL and UNMOVED. Change ONLY her eyelids: close both matte warm-porcelain eyelids completely shut along the lower eye contour, showing crisp gently curved black eyelash lines resting cleanly closed with zero iris or sclera visible. Designed to seamlessly swap with the canonical front neutral frame during a clean 2D blink cycle. Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-VIS-V1",
+      "order": 17,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Rig",
+      "category": "02-表情视线与口型",
+      "name": "口型-V1-微开",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/口型-V1-微开-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Strictly pixel-locked lip-sync viseme edit (V1 Slightly Open) of the attached front-view reference image of the Blue Yarn Girl on pure #FFFFFF white background. Keep her eyes (exact calm half-lidded blue eyes looking straight ahead), eyebrows, nose, head, yarn ball, tiny upper-right blue yarn tip, body, dress, arms, legs, boots, lighting, and exact scale 100% IDENTICAL and UNMOVED. Change ONLY her tiny mouth: softly part her small matte porcelain lips into a delicate restrained narrow slit (~3mm slightly open mouth for starting a quiet spoken syllable, soft muted warm-rose inner shadow, NO visible teeth, NO smile grin, faithful small designer-toy lip scale). Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-VIS-V2",
+      "order": 18,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Rig",
+      "category": "02-表情视线与口型",
+      "name": "口型-V2-扁口",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/口型-V2-扁口-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Strictly pixel-locked lip-sync viseme edit (V2 Flat Wide Vowel 'e/i') of the attached front-view reference image of the Blue Yarn Girl on pure #FFFFFF white background. Keep her eyes (exact calm half-lidded blue eyes looking straight ahead), eyebrows, nose, head, yarn ball, tiny upper-right blue yarn tip, body, dress, arms, legs, boots, lighting, and exact scale 100% IDENTICAL and UNMOVED. Change ONLY her tiny mouth: shape her small restrained lips into a subtle slightly wider flat horizontal parted vowel shape ('e / i' sound—narrow vertically, subtly wider horizontally, soft muted warm-rose inner shadow, NO big grin, NO wide cartoon smile, NO prominent white teeth). Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-VIS-V3",
+      "order": 19,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Rig",
+      "category": "02-表情视线与口型",
+      "name": "口型-V3-圆口",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/口型-V3-圆口-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Strictly pixel-locked lip-sync viseme edit (V3 Small Round Vowel 'o/u') of the attached front-view reference image of the Blue Yarn Girl on pure #FFFFFF white background. Keep her eyes (exact calm half-lidded blue eyes looking straight ahead), eyebrows, nose, head, yarn ball, tiny upper-right blue yarn tip, body, dress, arms, legs, boots, lighting, and exact scale 100% IDENTICAL and UNMOVED. Change ONLY her tiny mouth: shape her small matte porcelain lips into a delicate neat small round circular 'o / u' opening (~5mm diameter, gently pursed smooth lip rim, soft muted dark-rose interior shadow, NO teeth, restrained refined collectible-doll proportion). Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-VIS-V4",
+      "order": 20,
+      "stage": "expressions_gaze_visemes",
+      "priority": "P1-Rig",
+      "category": "02-表情视线与口型",
+      "name": "口型-V4-轻叹",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/02-表情视线与口型/口型-V4-轻叹-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Strictly pixel-locked lip-sync viseme edit (V4 Gentle Sigh / Soft Open 'ah') of the attached front-view reference image of the Blue Yarn Girl on pure #FFFFFF white background. Keep her eyes (exact calm half-lidded blue eyes looking straight ahead), eyebrows, nose, head, yarn ball, tiny upper-right blue yarn tip, body, dress, arms, legs, boots, lighting, and exact scale 100% IDENTICAL and UNMOVED. Change ONLY her tiny mouth: relax her small matte porcelain lips into a restrained soft breathy oval-teardrop gentle sigh ('轻叹' / soft quiet 'ah', slightly taller and softer than a tiny slit with gently arched upper lip and relaxed lower lip, muted warm-rose interior shadow, NO teeth, calm understated wistful tone). Pure #FFFFFF studio background."
+    },
+    {
+      "id": "G-POSE-02",
+      "order": 21,
+      "stage": "poses",
+      "priority": "P2-Poses",
+      "category": "03-高频动作",
+      "name": "02-指左",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/03-高频动作/02-指左-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference image of the stylized 3D collectible designer-toy Blue Yarn Girl, render a full-body studio pose of her calmly POINTING TO SCREEN LEFT ('指左') on a pure solid seamless #FFFFFF white background, matching the exact character scale, proportions (1.85-head-tall), and ground plane. Keep 100% identical character DNA: oversized cobalt-blue (#0150E6) chunky twisted wool yarn ball head (NO hair/bangs) with the single tiny curled blue yarn tip at SCREEN UPPER-RIGHT, matte warm porcelain skin (#F6C4AE) with soft peach blush, calm half-lidded slate-blue eyes (#6994C9) with crisp black upper lash lines, tiny closed neutral inverted-v mouth, cobalt-blue wrapped yarn mini-dress, slender matte limbs, and cobalt-blue chunky ribbed knit ankle boots planted stably side by side. Pose: torso facing mostly forward with a subtle ~10-degree turn toward screen left; her right arm (on screen left) is raised gracefully to chest height extending outward toward SCREEN LEFT with her delicate matte porcelain hand and index finger pointing calmly toward screen left; her left arm relaxes naturally at her side; her blue eyes glance attentively toward screen left. Even soft studio lighting, pure #FFFFFF white background, generous white margin on all sides."
+    },
+    {
+      "id": "G-POSE-03",
+      "order": 22,
+      "stage": "poses",
+      "priority": "P2-Poses",
+      "category": "03-高频动作",
+      "name": "03-指右",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/03-高频动作/03-指右-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference image of the stylized 3D collectible designer-toy Blue Yarn Girl, render a full-body studio pose of her calmly POINTING TO SCREEN RIGHT ('指右') on a pure solid seamless #FFFFFF white background, matching the exact character scale, proportions (1.85-head-tall), and ground plane. STRICTLY NOT a horizontal flip: her single tiny curled loose cobalt-blue yarn tip MUST remain anchored on SCREEN UPPER-RIGHT (character's upper-left head). Keep 100% identical character DNA: oversized cobalt-blue (#0150E6) chunky twisted wool yarn ball head (NO hair/bangs), matte warm porcelain skin (#F6C4AE) with soft peach blush, calm half-lidded slate-blue eyes (#6994C9) with crisp black upper lash lines, tiny closed neutral inverted-v mouth, cobalt-blue wrapped yarn mini-dress, slender matte limbs, and cobalt-blue chunky ribbed knit ankle boots planted stably side by side. Pose: torso facing mostly forward with a subtle ~10-degree turn toward screen right; her left arm (on screen right) is raised gracefully to chest height extending outward toward SCREEN RIGHT with her delicate matte porcelain hand and index finger pointing calmly toward screen right; her right arm relaxes naturally at her side; her blue eyes glance attentively toward screen right. Even soft studio lighting, pure #FFFFFF white background, generous white margin on all sides."
+    },
+    {
+      "id": "G-POSE-04",
+      "order": 23,
+      "stage": "poses",
+      "priority": "P2-Poses",
+      "category": "03-高频动作",
+      "name": "04-坐姿",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/03-高频动作/04-坐姿-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference image of the stylized 3D collectible designer-toy Blue Yarn Girl, render a full-body SEATED POSE ('坐姿') on a pure solid seamless #FFFFFF studio white background with NO chair, NO stool, NO box, and NO props (she sits calmly on an invisible flat white surface/ledge so she can be cleanly isolated on transparent alpha). Keep 100% identical character DNA and proportions: oversized cobalt-blue (#0150E6) chunky twisted wool yarn ball head (NO hair/bangs) with the single tiny curled blue yarn tip on SCREEN UPPER-RIGHT, matte warm porcelain skin (#F6C4AE) with soft peach blush, calm half-lidded slate-blue eyes (#6994C9) looking softly forward, tiny closed neutral inverted-v mouth, cobalt-blue chunky twisted wool cross-wrapped mini-dress, slender matte porcelain arms resting lightly downward beside her hips/thighs with gentle fingers, knees bent gracefully forward with slender matte legs tucked neatly forward-downward and matching cobalt-blue chunky ribbed knit ankle boots resting calmly close together. Soft even studio lighting, pure #FFFFFF white background, generous white margin on all sides."
+    },
+    {
+      "id": "G-POSE-05",
+      "order": 24,
+      "stage": "poses",
+      "priority": "P2-Poses",
+      "category": "03-高频动作",
+      "name": "05-俯视观察",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/03-高频动作/05-俯视观察-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference image of the stylized 3D collectible designer-toy Blue Yarn Girl, render a full-body studio pose of her LEANING SLIGHTLY FORWARD AND LOOKING DOWNWARD IN CURIOUS OBSERVATION ('俯视观察') on a pure solid seamless #FFFFFF white background, matching the exact character scale and ground plane. Keep 100% identical character DNA: oversized cobalt-blue (#0150E6) chunky twisted wool yarn ball head (NO hair/bangs) with the single tiny curled blue yarn tip on SCREEN UPPER-RIGHT, matte warm porcelain skin (#F6C4AE) with soft peach blush, cobalt-blue wrapped yarn mini-dress, slender matte arms and legs, and cobalt-blue chunky knit ankle boots planted firmly on the white studio floor. Pose: body angled subtly ~15 degrees, torso and head gently leaning forward (~18 degrees) and tilting slightly downward as if carefully inspecting an artwork or small object below her; calm half-lidded slate-blue eyes (#6994C9) gazing intently downward with quiet curiosity, tiny closed neutral mouth; slender arms relaxed softly slightly behind/beside her hips for cute natural balance. Soft even studio lighting, pure #FFFFFF white background, generous white margin on all sides."
+    },
+    {
+      "id": "G-POSE-06",
+      "order": 25,
+      "stage": "poses",
+      "priority": "P2-Poses",
+      "category": "03-高频动作",
+      "name": "06-托腮思考",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/03-高频动作/06-托腮思考-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference image of the stylized 3D collectible designer-toy Blue Yarn Girl, render a full-body studio pose of her RESTING ONE HAND GENTLY ON HER CHIN/CHEEK IN QUIET THOUGHT ('托腮思考') on a pure solid seamless #FFFFFF white background, matching the exact character scale and ground plane. Keep 100% identical character DNA: oversized cobalt-blue (#0150E6) chunky twisted wool yarn ball head (NO hair/bangs) with the single tiny curled blue yarn tip on SCREEN UPPER-RIGHT, matte warm porcelain skin (#F6C4AE) with soft peach blush, cobalt-blue wrapped yarn mini-dress, slender matte limbs, and cobalt-blue chunky ribbed knit ankle boots standing neatly on the floor. Pose: her right arm (screen left) bends smoothly upward at the elbow so her slender matte fingertips lightly touch/support the side of her warm peach chin and lower cheek in an understated thoughtful pose; her left arm relaxes naturally at her side; her yarn ball head tilts subtly ~4 degrees clockwise; her calm half-lidded slate-blue eyes (#6994C9) glance subtly upward-right in quiet reflection, tiny closed neutral inverted-v mouth. Soft even studio lighting, pure #FFFFFF white background, generous white margin on all sides."
+    },
+    {
+      "id": "G-POSE-07",
+      "order": 26,
+      "stage": "poses",
+      "priority": "P2-Poses",
+      "category": "03-高频动作",
+      "name": "07-双手推取景框",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/03-高频动作/07-双手推取景框-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference image of the stylized 3D collectible designer-toy Blue Yarn Girl, render a full-body studio pose of her GENTLY PUSHING AN INVISIBLE VERTICAL VIEWFINDER FRAME EDGE TO SCREEN RIGHT WITH BOTH HANDS ('双手推取景框') on a pure solid seamless #FFFFFF white background—render NO drawn physical frame, NO box, and NO props so a crisp graphic frame can be aligned directly against her palms in compositing. Keep 100% identical character DNA, scale, and ground plane: oversized cobalt-blue (#0150E6) chunky twisted wool yarn ball head (NO hair/bangs) with the single tiny curled blue yarn tip on SCREEN UPPER-RIGHT, matte warm porcelain skin (#F6C4AE), cobalt-blue wrapped yarn mini-dress, slender matte arms and legs, and cobalt-blue knit ankle boots planted steadily on the studio floor. Pose: torso angled ~25 degrees toward SCREEN RIGHT with slight poised forward lean; BOTH slender matte arms raised smoothly to chest/waist height extending toward screen right, with both delicate open hands and flat vertical palms aligned side by side facing outward toward screen right as if gently sliding/nudging a lightweight vertical frame edge rightward; calm focused half-lidded slate-blue eyes (#6994C9) looking steadily toward screen right, tiny closed neutral mouth. Even soft studio lighting, pure #FFFFFF background, generous white margin on all sides."
+    },
+    {
+      "id": "G-POSE-08",
+      "order": 27,
+      "stage": "poses",
+      "priority": "P2-Poses",
+      "category": "03-高频动作",
+      "name": "08-边缘探头让位",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/G-正面基准-白底.png"
+      ],
+      "target_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/01-蓝毛线女孩/03-高频动作/08-边缘探头让位-白底.png",
+      "aspect_ratio": "1:1",
+      "prompt": "Using the attached reference image of the stylized 3D collectible designer-toy Blue Yarn Girl, render a full-body studio pose of her CURIOUSLY PEEKING INWARD FROM AN INVISIBLE LEFT EDGE TO YIELD STAGE SPACE ('边缘探头让位') on a pure solid seamless #FFFFFF white background. IMPORTANT: keep her ENTIRE figure completely inside the square canvas with generous pure white margin on all four sides (do NOT crop off her body at the image border—draw NO wall or prop!) so the RGBA cutout can be smoothly slid to any video edge. Keep 100% identical character DNA and scale: oversized cobalt-blue (#0150E6) chunky twisted wool yarn ball head (NO hair/bangs) with the single tiny curled blue yarn tip on SCREEN UPPER-RIGHT, matte warm porcelain skin (#F6C4AE), cobalt-blue wrapped yarn mini-dress, slender matte limbs, and cobalt-blue chunky knit ankle boots. Pose: feet planted neatly together while her upper body and oversized yarn ball head lean gracefully ~18 degrees diagonally toward SCREEN RIGHT in a charming curious 'peeking around a doorway' posture; her right hand (screen left) rests subtly at waist height lightly touching an invisible vertical edge while her left hand tucks gently close to her dress; calm curious half-lidded slate-blue eyes (#6994C9) glancing softly toward screen right to invite viewers to look at the open space on the right, tiny closed neutral mouth. Soft even studio lighting, pure #FFFFFF white background."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "G_3D_TopDown_Ortho",
+    "ok": true,
+    "path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/reference_sheets/G_3D_TopDown_Ortho.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Nano Banana 2.1",
+    "resolution": "1K",
+    "elapsedMs": 29212
+  },
+  {
+    "id": "G_3D_Face_Delit_Texture",
+    "ok": true,
+    "path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/reference_sheets/G_3D_Face_Delit_Texture.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Nano Banana 2.1",
+    "resolution": "1K",
+    "elapsedMs": 27365
+  },
+  {
+    "id": "G_3D_Yarn_Macro_Detail",
+    "ok": true,
+    "path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/reference_sheets/G_3D_Yarn_Macro_Detail.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Nano Banana 2.1",
+    "resolution": "1K",
+    "elapsedMs": 27256
+  },
+  {
+    "id": "C_3D_TopDown_Ortho",
+    "ok": true,
+    "path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/reference_sheets/C_3D_TopDown_Ortho.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Nano Banana 2.1",
+    "resolution": "1K",
+    "elapsedMs": 27093
+  },
+  {
+    "id": "C_3D_Front_Delit_ColorMap",
+    "ok": true,
+    "path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/reference_sheets/C_3D_Front_Delit_ColorMap.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Nano Banana 2.1",
+    "resolution": "1K",
+    "elapsedMs": 23107
+  },
+  {
+    "id": "C_3D_Tail_Side_Ortho",
+    "ok": true,
+    "path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/reference_sheets/C_3D_Tail_Side_Ortho.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "model": "Nano Banana 2.1",
+    "resolution": "1K",
+    "elapsedMs": 27213
+  }
+]

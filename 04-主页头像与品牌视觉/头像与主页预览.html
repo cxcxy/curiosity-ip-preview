@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>守住你的好奇心 · 蓝毛线女孩 &amp; 粉猫 头像与主页视觉验收台（v1.0）</title>
+  <style>
+    :root {
+      --paper: #FAF7F2;
+      --white: #FFFFFF;
+      --navy: #101525;
+      --douyin-dark: #16161A;
+      --douyin-panel: #1F2028;
+      --ink: #1B1E28;
+      --muted: #656C7D;
+      --line: #E6E1D8;
+      --cobalt: #0150E6;
+      --cobalt-hi: #1975FC;
+      --pink: #FC4DA2;
+      --pink-soft: #FCE0EB;
+      --skin: #F6C4AE;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow: 0 10px 30px rgba(16, 21, 37, 0.06);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 14.5px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 28px 24px 72px;
+    }
+    header.masthead {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+      position: relative;
+    }
+    header.masthead::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 128px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--cobalt) 0 65%, var(--pink) 65% 100%);
+      border-radius: 2px;
+    }
+    .eyebrow {
+      font-size: 11.5px;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+      color: var(--cobalt);
+      text-transform: uppercase;
+      margin: 0 0 6px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(22px, 3vw, 30px);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .pill .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+    .back-link {
+      text-decoration: none;
+      color: var(--cobalt);
+      font-weight: 600;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    section.panel {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      margin-top: 24px;
+      box-shadow: var(--shadow);
+    }
+    .panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .panel-head h2 {
+      margin: 0;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    .panel-desc {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .seg {
+      display: inline-flex;
+      background: var(--paper);
+      padding: 3px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+    }
+    .seg button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .seg button.active {
+      background: var(--white);
+      color: var(--ink);
+      font-weight: 650;
+      box-shadow: 0 2px 6px rgba(16, 21, 37, 0.08);
+    }
+    label.chip-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      font-size: 12.5px;
+      cursor: pointer;
+      user-select: none;
+    }
+    label.chip-toggle input { accent-color: var(--cobalt); margin: 0; }
+
+    /* Dual Surface Avatar QA */
+    .surface-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 980px) {
+      .surface-grid { grid-template-columns: 1fr; }
+    }
+    .surface {
+      border-radius: 15px;
+      padding: 18px;
+      border: 1px solid var(--line);
+    }
+    .surface.light {
+      background: #F6F7FA;
+      color: var(--ink);
+    }
+    .surface.dark {
+      background: var(--douyin-dark);
+      color: #F2F4F8;
+      border-color: #2B2D3A;
+    }
+    .surface-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 650;
+      margin-bottom: 14px;
+    }
+    .surface-bar .sub {
+      font-weight: 400;
+      font-size: 11.5px;
+      opacity: 0.72;
+    }
+    .av-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .av-card {
+      border-radius: 12px;
+      padding: 14px 16px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(16, 21, 37, 0.08);
+    }
+    .surface.dark .av-card {
+      background: var(--douyin-panel);
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    .av-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 8px;
+    }
+    .av-card-title {
+      font-size: 13px;
+      font-weight: 650;
+    }
+    .av-card-meta {
+      font-size: 11.5px;
+      opacity: 0.7;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .sizes-strip {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .sz-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .sz-ring {
+      position: relative;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
+    }
+    .surface.dark .sz-ring {
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16);
+    }
+    .sz-ring img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .sz-ring.checker {
+      background-image:
+        linear-gradient(45deg, #d7dae2 25%, transparent 25%),
+        linear-gradient(-45deg, #d7dae2 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #d7dae2 75%),
+        linear-gradient(-45deg, transparent 75%, #d7dae2 75%);
+      background-size: 12px 12px;
+      background-position: 0 0, 0 6px, 6px -6px, -6px 0;
+      background-color: #f4f5f8;
+    }
+    .surface.dark .sz-ring.checker {
+      background-color: #16161A;
+      background-image: none;
+    }
+    .safe-guide {
+      position: absolute;
+      inset: 5%;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(1, 80, 230, 0.85);
+      pointer-events: none;
+      display: none;
+    }
+    body.show-safe-ring .safe-guide { display: block; }
+    .sz-cap {
+      font-size: 11px;
+      opacity: 0.72;
+      font-variant-numeric: tabular-nums;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    /* Realistic Douyin comment bar preview */
+    .feed-sim {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed rgba(128, 134, 150, 0.25);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+    .feed-sim .uname { font-weight: 650; margin-right: 6px; }
+    .feed-sim .utext { opacity: 0.78; }
+
+    /* Banner Stage & Mobile Mockup */
+    .banner-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.85fr);
+      gap: 20px;
+      align-items: start;
+    }
+    @media (max-width: 1020px) {
+      .banner-layout { grid-template-columns: 1fr; }
+    }
+    .banner-stage {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #EAECEF;
+      aspect-ratio: 16 / 9;
+    }
+    .banner-stage img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .banner-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      display: none;
+    }
+    body.show-banner-guides .banner-overlay { display: block; }
+    .guide-band-top {
+      position: absolute;
+      left: 0; right: 0; top: 0; height: 14%;
+      background: rgba(1, 80, 230, 0.12);
+      border-bottom: 1.5px dashed rgba(1, 80, 230, 0.75);
+    }
+    .guide-band-bottom {
+      position: absolute;
+      left: 0; right: 0; bottom: 0; height: 24%;
+      background: rgba(252, 77, 162, 0.11);
+      border-top: 1.5px dashed rgba(252, 77, 162, 0.75);
+    }
+    .guide-ground {
+      position: absolute;
+      left: 0; right: 0; top: 75.92%;
+      border-top: 2px solid #FC4DA2;
+    }
+    .guide-girl-top {
+      position: absolute;
+      left: 55%; right: 4%; top: 22.22%;
+      border-top: 1.5px dashed #0150E6;
+    }
+    .guide-cat-top {
+      position: absolute;
+      left: 55%; right: 4%; top: 43.70%;
+      border-top: 1.5px dashed #FC4DA2;
+    }
+    .guide-tag {
+      position: absolute;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font: 600 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: #fff;
+      background: rgba(16, 21, 37, 0.84);
+    }
+
+    /* Three Banner Thumbnails */
+    .banner-thumbs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .b-thumb {
+      cursor: pointer;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid var(--line);
+      background: var(--white);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .b-thumb:hover { transform: translateY(-2px); }
+    .b-thumb.active { border-color: var(--cobalt); box-shadow: 0 0 0 3px rgba(1, 80, 230, 0.15); }
+    .b-thumb img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+    .b-thumb .cap {
+      padding: 8px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .b-thumb .hex {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    /* Mobile Douyin Profile Mockup */
+    .phone {
+      width: 100%;
+      max-width: 340px;
+      margin: 0 auto;
+      border-radius: 30px;
+      overflow: hidden;
+      border: 6px solid #222530;
+      background: var(--douyin-dark);
+      color: #F4F6FA;
+      box-shadow: 0 18px 40px rgba(16, 21, 37, 0.22);
+    }
+    .phone.phone-light {
+      background: #FFFFFF;
+      color: #181B24;
+      border-color: #D9DDE6;
+    }
+    .phone-cover {
+      position: relative;
+      height: 186px;
+      overflow: hidden;
+      background: #101525;
+    }
+    .phone-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 62% 48%;
+    }
+    .phone-cover::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16,21,37,0.28) 0%, rgba(16,21,37,0) 35%, rgba(16,21,37,0.62) 100%);
+    }
+    .phone.phone-light .phone-cover::after {
+      background: linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0) 45%, rgba(255,255,255,0.45) 100%);
+    }
+    .phone-status {
+      position: absolute;
+      top: 10px; left: 16px; right: 16px;
+      display: flex; justify-content: space-between;
+      font-size: 11px; font-weight: 600; color: #fff;
+      z-index: 2;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+    }
+    .phone-body {
+      padding: 0 16px 20px;
+      position: relative;
+    }
+    .phone-av-row {
+      display: flex;
+      align-items: flex-end;
+      gap: 12px;
+      margin-top: -40px;
+      position: relative;
+      z-index: 3;
+    }
+    .phone-av {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid var(--douyin-dark);
+      background: #fff;
+      flex-shrink: 0;
+    }
+    .phone.phone-light .phone-av { border-color: #FFFFFF; }
+    .phone-av img { width: 100%; height: 100%; object-fit: cover; }
+    .phone-name { font-size: 16px; font-weight: 700; margin: 0 0 2px; }
+    .phone-id { font-size: 11px; opacity: 0.65; }
+    .phone-bio {
+      margin: 12px 0 10px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      opacity: 0.88;
+    }
+    .phone-stats {
+      display: flex; gap: 16px; font-size: 12px; opacity: 0.72;
+      padding-top: 8px;
+      border-top: 1px solid rgba(128,136,154,0.2);
+    }
+    .phone-controls {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+    .phone-controls button {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 11.5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .phone-controls button.active {
+      background: var(--cobalt);
+      color: #fff;
+      border-color: var(--cobalt);
+    }
+
+    /* Palette */
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+      gap: 10px;
+    }
+    .swatch {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      cursor: pointer;
+      transition: border-color 0.15s ease;
+    }
+    .swatch:hover { border-color: var(--cobalt); }
+    .swatch .chip {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      flex-shrink: 0;
+      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+    }
+    .swatch .sname { font-size: 12.5px; font-weight: 650; display: block; }
+    .swatch .shex { font-size: 11.5px; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy);
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 999;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">IP 母版 v1.0 · 04-主页头像与品牌视觉</p>
+        <h1>守住你的好奇心 · 蓝毛线女孩 &amp; 粉猫 头像与主页视觉验收台</h1>
+        <p class="subtitle">108 / 72 / 56 / 44 / 32 px 浅深双底圆形头像可读性验证 · 三中性画廊主页横幅对比 · 严格 60% 比例与零白边复核</p>
+      </div>
+      <div class="meta-pills">
+        <span class="pill"><span class="dot" style="background:#0150E6"></span>蓝毛线 #0150E6</span>
+        <span class="pill"><span class="dot" style="background:#FC4DA2"></span>粉猫 #FC4DA2</span>
+        <span class="pill">同框比例 1 : 0.60</span>
+        <span class="pill"><a class="back-link" href="../IP母版验收总览.html">返回母版总览 →</a></span>
+      </div>
+    </header>
+
+    <!-- SECTION 1: AVATARS -->
+    <section class="panel" id="sec-avatars">
+      <div class="panel-head">
+        <div>
+          <h2>01 · 圆形头像五尺寸浅/深双底验收（108 / 72 / 56 / 44 / 32 px）</h2>
+          <p class="panel-desc">同时测试单人女孩、单人粉猫、双人同框（60% 全入圆）与双人近景（32px 高辨识特写）在浅色页面与抖音暗黑模式（#16161A）下的清晰度与零白边表现。</p>
+        </div>
+        <div class="controls">
+          <div class="seg" id="avVariantSeg" role="group" aria-label="头像底色版本">
+            <button data-variant="纯白底" class="active">纯白底 #FFFFFF</button>
+            <button data-variant="暖纸白">暖纸白 #FAF7F2</button>
+            <button data-variant="深墨蓝">深墨蓝 #101525</button>
+            <button data-variant="透明">纯透明 RGBA</button>
+          </div>
+          <label class="chip-toggle">
+            <input type="checkbox" id="toggleSafeRing">
+            显示 90% 圆形安全线
+          </label>
+        </div>
+      </div>
+
+      <div class="surface-grid">
+        <!-- Light Surface -->
+        <div class="surface light">
+          <div class="surface-bar">
+            <span>浅色环境 · 小红书 / 微信 / 浅色评论流</span>
+            <span class="sub">Surface #F6F7FA</span>
+          </div>
+          <div class="av-rows" id="lightAvRows"></div>
+        </div>
+        <!-- Douyin Dark Surface -->
+        <div class="surface dark">
+          <div class="surface-bar">
+            <span>抖音深色环境 · 暗黑主页 / 视频流 / 评论区</span>
+            <span class="sub">Surface #16161A（验证零白边）</span>
+          </div>
+          <div class="av-rows" id="darkAvRows"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: BANNERS & DOUYIN MOCKUP -->
+    <section class="panel" id="sec-banners">
+      <div class="panel-head">
+        <div>
+          <h2>02 · 主页横幅三中性画廊底色对比（1920×1080 · 60% 比例锁地）</h2>
+          <p class="panel-desc">影棚纯白 #FFFFFF / 暖纸编辑白 #FAF7F2 / 深夜墨蓝 #101525。右侧双角色锁死地面 y=820、女孩高 580px / 粉猫含尾高 348px（精确 60.0%），左下预留抖音圆头像与昵称安全区。</p>
+        </div>
+        <div class="controls">
+          <label class="chip-toggle">
+            <input type="checkbox" id="toggleBannerGuides">
+            显示抖音安全区 &amp; 60% 比例线
+          </label>
+        </div>
+      </div>
+
+      <div class="banner-layout">
+        <div>
+          <div class="banner-stage" id="bannerStage">
+            <img id="bannerHeroImg" src="主页横幅/主页横幅-02-暖纸编辑白-FAF7F2.png" alt="主页横幅预览">
+            <div class="banner-overlay">
+              <div class="guide-band-top"><span class="guide-tag" style="top:8px;left:10px;">顶部状态栏 / 导航安全留白（y = 0..150）</span></div>
+              <div class="guide-girl-top"><span class="guide-tag" style="top:-22px;right:6px;background:#0150E6;">女孩顶 y=240（100% = 580px）</span></div>
+              <div class="guide-cat-top"><span class="guide-tag" style="top:-22px;right:6px;background:#FC4DA2;">粉猫尾顶 y=472（精确 60.0% = 348px）</span></div>
+              <div class="guide-ground"><span class="guide-tag" style="top:4px;right:6px;">地面锁线 y=820（脚底/爪底齐平）</span></div>
+              <div class="guide-band-bottom"><span class="guide-tag" style="bottom:8px;left:10px;">左下抖音圆形头像 + 昵称覆盖区（文案严格避让）</span></div>
+            </div>
+          </div>
+
+          <div class="banner-thumbs" id="bannerThumbs">
+            <div class="b-thumb" data-src="主页横幅/主页横幅-01-影棚纯白-FFFFFF.png" data-phone="light">
+              <img src="主页横幅/主页横幅-01-影棚纯白-FFFFFF.png" alt="影棚纯白">
+              <div class="cap"><span>01 · 影棚纯白</span><span class="hex">#FFFFFF</span></div>
+            </div>
+            <div class="b-thumb active" data-src="主页横幅/主页横幅-02-暖纸编辑白-FAF7F2.png" data-phone="light">
+              <img src="主页横幅/主页横幅-02-暖纸编辑白-FAF7F2.png" alt="暖纸编辑白">
+              <div class="cap"><span>02 · 暖纸编辑白（推荐）</span><span class="hex">#FAF7F2</span></div>
+            </div>
+            <div class="b-thumb" data-src="主页横幅/主页横幅-03-深夜墨蓝-101525.png" data-phone="dark">
+              <img src="主页横幅/主页横幅-03-深夜墨蓝-101525.png" alt="深夜墨蓝">
+              <div class="cap"><span>03 · 深夜墨蓝</span><span class="hex">#101525</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Profile Simulator -->
+        <div>
+          <div class="phone" id="phoneMock">
+            <div class="phone-cover">
+              <div class="phone-status"><span>9:41</span><span>5G · 100%</span></div>
+              <img id="phoneCoverImg" src="主页横幅/主页横幅-02-暖纸编辑白-FAF7F2.png" alt="抖音主页封面模拟">
+            </div>
+            <div class="phone-body">
+              <div class="phone-av-row">
+                <div class="phone-av">
+                  <img id="phoneAvImg" src="头像精裁/头像-GC-双人近景-暖纸白-1024.png" alt="主页模拟头像">
+                </div>
+                <div>
+                  <p class="phone-name">守住你的好奇心</p>
+                  <div class="phone-id">抖音号：curiosity_lab（拟稿预览）</div>
+                </div>
+              </div>
+              <p class="phone-bio">对技术祛魅，对世界着迷。<br>看点好看的，想点有趣的，做点好玩的。关于审美、创意，以及人的生命力。</p>
+              <div class="phone-stats">
+                <span><strong>60%</strong> 双IP比例</span>
+                <span><strong>v1.0</strong> 蓝毛线 × 粉猫</span>
+              </div>
+            </div>
+          </div>
+          <div class="phone-controls" id="phoneAvSwitcher">
+            <button data-av="头像精裁/头像-G-蓝毛线女孩-暖纸白-1024.png">女孩头像</button>
+            <button data-av="头像精裁/头像-C-粉猫-暖纸白-1024.png">粉猫头像</button>
+            <button data-av="头像精裁/头像-GC-双人同框-暖纸白-1024.png">双人同框</button>
+            <button data-av="头像精裁/头像-GC-双人近景-暖纸白-1024.png" class="active">双人近景</button>
+            <button id="togglePhoneTheme">切换手机浅/深</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PALETTE -->
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>03 · 官方实测色板（点击复制 HEX）</h2>
+          <p class="panel-desc">严禁引入高饱和第三色干扰钴蓝毛线（#0150E6）与长绒粉猫（#FC4DA2）视觉主轴。</p>
+        </div>
+      </div>
+      <div class="swatch-grid" id="swatchGrid"></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const AVATAR_SPECS = [
+      { key: "G", prefix: "头像-G-蓝毛线女孩", title: "G · 蓝毛线女孩（单人精裁）", note: "头球+右上蓝线头安全半径 87.5%" },
+      { key: "C", prefix: "头像-C-粉猫", title: "C · 粉猫（全轮廓问号尾）", note: "含问号尾+四爪安全半径 86.2%" },
+      { key: "GC_full", prefix: "头像-GC-双人同框", title: "GC · 双人同框（60%全入圆）", note: "双人完整剪影安全半径 ≤ 89%" },
+      { key: "GC_closeup", prefix: "头像-GC-双人近景", title: "GC · 双人近景（32px高辨识）", note: "保留60%基准构图，放大双脸与问号尾" },
+    ];
+    const SIZES = [108, 72, 56, 44, 32];
+    const PALETTE = [
+      { name: "G 蓝毛线主色", hex: "#0150E6" },
+      { name: "G 蓝毛线亮部", hex: "#1975FC" },
+      { name: "G 蓝毛线暗部", hex: "#002083" },
+      { name: "G 哑光素瓷肤", hex: "#F6C4AE" },
+      { name: "G 柔桃微腮红", hex: "#EAA38D" },
+      { name: "G 冷感蓝虹膜", hex: "#6994C9" },
+      { name: "C 粉猫长绒主色", hex: "#FC4DA2" },
+      { name: "C 粉猫毛尖亮部", hex: "#FD98CF" },
+      { name: "C 粉猫深层阴影", hex: "#CF1E63" },
+      { name: "C 月牙嘴套(仅正面)", hex: "#FCE0EB" },
+      { name: "中性影棚纯白", hex: "#FFFFFF" },
+      { name: "暖纸编辑白", hex: "#FAF7F2" },
+      { name: "深夜墨蓝底", hex: "#101525" },
+    ];
+
+    let currentVariant = "纯白底";
+
+    function renderAvatars() {
+      const lightWrap = document.getElementById("lightAvRows");
+      const darkWrap = document.getElementById("darkAvRows");
+      lightWrap.innerHTML = "";
+      darkWrap.innerHTML = "";
+
+      const isTrans = currentVariant === "透明";
+      AVATAR_SPECS.forEach((sp) => {
+        const srcLight = `头像精裁/${sp.prefix}-${currentVariant}-1024.png`;
+        // On dark surface, show user-selected variant so they can inspect BOTH white-bg avatar in dark app AND navy/transparent directly!
+        const srcDark = srcLight;
+
+        [
+          { container: lightWrap, src: srcLight, surface: "light" },
+          { container: darkWrap, src: srcDark, surface: "dark" },
+        ].forEach(({ container, src, surface }) => {
+          const card = document.createElement("div");
+          card.className = "av-card";
+          const ringsHtml = SIZES.map(
+            (sz) => `
+            <div class="sz-col">
+              <div class="sz-ring ${isTrans ? "checker" : ""}" style="width:${sz}px;height:${sz}px;">
+                <img src="${src}" alt="${sp.title} ${sz}px" loading="lazy">
+                <div class="safe-guide"></div>
+              </div>
+              <span class="sz-cap">${sz}px</span>
+            </div>`
+          ).join("");
+
+          card.innerHTML = `
+            <div class="av-card-head">
+              <span class="av-card-title">${sp.title}</span>
+              <span class="av-card-meta">${sp.note}</span>
+            </div>
+            <div class="sizes-strip">${ringsHtml}</div>
+            <div class="feed-sim">
+              <div class="sz-ring ${isTrans ? "checker" : ""}" style="width:32px;height:32px;">
+                <img src="${src}" alt="32px comment sim">
+              </div>
+              <div>
+                <span class="uname">守住你的好奇心</span>
+                <span class="utext">${surface === "light" ? "同一张图，换个取景框试试看。" : "32px 评论流识别检验：色块与眼神是否清晰？"}</span>
+              </div>
+            </div>
+          `;
+          container.appendChild(card);
+        });
+      });
+    }
+
+    document.querySelectorAll("#avVariantSeg button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#avVariantSeg button").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentVariant = btn.dataset.variant;
+        renderAvatars();
+      });
+    });
+
+    document.getElementById("toggleSafeRing").addEventListener("change", (e) => {
+      document.body.classList.toggle("show-safe-ring", e.target.checked);
+    });
+
+    document.getElementById("toggleBannerGuides").addEventListener("change", (e) => {
+      document.body.classList.toggle("show-banner-guides", e.target.checked);
+    });
+
+    // Banner switcher
+    const bannerHero = document.getElementById("bannerHeroImg");
+    const phoneCover = document.getElementById("phoneCoverImg");
+    const phoneMock = document.getElementById("phoneMock");
+    document.querySelectorAll("#bannerThumbs .b-thumb").forEach((card) => {
+      card.addEventListener("click", () => {
+        document.querySelectorAll("#bannerThumbs .b-thumb").forEach((c) => c.classList.remove("active"));
+        card.classList.add("active");
+        bannerHero.src = card.dataset.src;
+        phoneCover.src = card.dataset.src;
+        phoneMock.classList.toggle("phone-light", card.dataset.phone === "light");
+      });
+    });
+
+    // Phone avatar switcher
+    const phoneAv = document.getElementById("phoneAvImg");
+    document.querySelectorAll("#phoneAvSwitcher button[data-av]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#phoneAvSwitcher button[data-av]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        phoneAv.src = btn.dataset.av;
+      });
+    });
+    document.getElementById("togglePhoneTheme").addEventListener("click", () => {
+      phoneMock.classList.toggle("phone-light");
+    });
+
+    // Swatches
+    const toast = document.getElementById("toast");
+    let toastTimer = null;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
+    }
+
+    const swGrid = document.getElementById("swatchGrid");
+    PALETTE.forEach((p) => {
+      const el = document.createElement("div");
+      el.className = "swatch";
+      el.innerHTML = `<span class="chip" style="background:${p.hex}"></span><span><span class="sname">${p.name}</span><span class="shex">${p.hex}</span></span>`;
+      el.addEventListener("click", () => {
+        if (navigator.clipboard) navigator.clipboard.writeText(p.hex).catch(() => {});
+        showToast(`已复制色值 ${p.hex}（${p.name}）`);
+      });
+      swGrid.appendChild(el);
+    });
+
+    renderAvatars();
+  </script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+{
+  "pipeline_version": "2.0_highcraft_flow_blender",
+  "blender_version": "5.2.3 LTS",
+  "turntable_engine": "CYCLES",
+  "video_engine": "BLENDER_EEVEE",
+  "blend_opened": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/DualIP_Studio_v1.0.blend",
+  "all_passed": true,
+  "audit": {
+    "passed": true,
+    "errors": [],
+    "missing_images_count": 0,
+    "girl_bones_count": 27,
+    "cat_bones_count": 22,
+    "tail_limits_ok": true,
+    "girl_shape_keys": [
+      "Basis",
+      "Blink_L",
+      "Blink_R",
+      "Squint",
+      "Viseme_Closed",
+      "Viseme_SmallOpen",
+      "Viseme_Flat",
+      "Viseme_Round",
+      "Viseme_Ah"
+    ],
+    "cat_shape_keys": [
+      "Basis",
+      "Blink_L",
+      "Blink_R",
+      "Speak_Subtle",
+      "Speak_Round",
+      "Speak_Settle"
+    ],
+    "girl_bounds": {
+      "min_x": -0.5268,
+      "max_x": 0.0568,
+      "min_y": -0.2686,
+      "max_y": 0.2686,
+      "min_z": -0.0,
+      "max_z": 1.0,
+      "height": 1.0
+    },
+    "cat_bounds": {
+      "min_x": 0.06,
+      "max_x": 0.43,
+      "min_y": -0.1743,
+      "max_y": 0.1943,
+      "min_z": 0.0,
+      "max_z": 0.6,
+      "height": 0.6
+    },
+    "cat_body_ears_height": 0.4015,
+    "height_ratio": 0.6,
+    "cat_mouth_at_zero": {
+      "checked": true,
+      "hidden": true,
+      "mouth_front_y": -0.1446,
+      "muzzle_surface_y": -0.173,
+      "recess_mm": 28.37
+    },
+    "cameras": [
+      "Cam_Front",
+      "Cam_Left45",
+      "Cam_Right45",
+      "Cam_Back",
+      "Cam_Closeup_G",
+      "Cam_Closeup_C",
+      "Cam_Duo_1080p"
+    ],
+    "action_name": "D_Look_120f",
+    "action_slots": [
+      [
+        "OBArmature_BlueGirl",
+        "OBJECT"
+      ],
+      [
+        "KEBlueGirl_Keys",
+        "KEY"
+      ],
+      [
+        "OBArmature_PinkCat",
+        "OBJECT"
+      ],
+      [
+        "KEPinkCat_Keys",
+        "KEY"
+      ]
+    ],
+    "file_sizes": {
+      "BlueGirl_Master_v1.0.blend": 19191406,
+      "PinkCat_Master_v1.0.blend": 5341166,
+      "DualIP_Studio_v1.0.blend": 19843368,
+      "BlueGirl_v1.0.glb": 17229896,
+      "PinkCat_v1.0.glb": 1255932
+    }
+  },
+  "turntable": {
+    "contact_sheet": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/renders/3D_转台六视图校验.png",
+    "meta": {
+      "width": 2464,
+      "height": 1740,
+      "mode": "RGBA",
+      "corner_alphas": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "video_and_determinism": {
+    "video_engine": "BLENDER_EEVEE",
+    "sequential_render_seconds": 513.34,
+    "determinism_passed": true,
+    "determinism_by_frame": {
+      "119": {
+        "max_matrix_diff": 0.0,
+        "max_pixel_diff": 0.011765,
+        "mean_pixel_diff": 0.0,
+        "deterministic": true
+      },
+      "52": {
+        "max_matrix_diff": 0.0,
+        "max_pixel_diff": 0.003922,
+        "mean_pixel_diff": 0.0,
+        "deterministic": true
+      },
+      "0": {
+        "max_matrix_diff": 0.0,
+        "max_pixel_diff": 0.015686,
+        "mean_pixel_diff": 0.0,
+        "deterministic": true
+      },
+      "74": {
+        "max_matrix_diff": 0.0,
+        "max_pixel_diff": 0.019608,
+        "mean_pixel_diff": 0.0,
+        "deterministic": true
+      },
+      "30": {
+        "max_matrix_diff": 0.0,
+        "max_pixel_diff": 0.011765,
+        "mean_pixel_diff": 0.0,
+        "deterministic": true
+      }
+    },
+    "keyframe_strip": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/renders/3D_关键帧校验_0_30_52_74_119.png",
+    "keyframe_strip_meta": {
+      "width": 3284,
+      "height": 444
+    },
+    "mp4_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/renders/DualIP_4s_对视测试.mp4",
+    "mp4_ffprobe": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "4.000000",
+      "nb_frames": "120",
+      "file_bytes": 1883507
+    }
+  }
+}

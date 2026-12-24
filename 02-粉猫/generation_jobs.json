@@ -1,0 +1,471 @@
+{
+  "schema_version": "1.0",
+  "owner": "cat-master",
+  "character_id": "C",
+  "character_name": "粉猫 (Pink Fluffy Question-Mark-Tail Cat, Male Voice Persona)",
+  "canonical_anchor_white": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png",
+  "canonical_anchor_rgba": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-RGBA.png",
+  "canonical_copies_already_placed": [
+    "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/01-正面-白底.png",
+    "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/01-默认高冷-白底.png",
+    "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/视线-正看-白底.png",
+    "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/01-默认蹲坐-白底.png"
+  ],
+  "recommended_settings": {
+    "model": "Nano Banana 3",
+    "resolution": "2K",
+    "aspect_ratio": "1:1",
+    "reference_images": [
+      "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+    ],
+    "background": "#FFFFFF pure seamless studio white",
+    "execution_order_note": "IMPORTANT: Run phase 1 jobs (C-V04 04-背面 and C-V02 02-左前45度) FIRST and notify @cat-master so tail root/curl geometry can be visually verified with read_file before generating phase 2 remaining views (C-V03, C-V05, C-V06), phase 3 expressions/gaze/speaking, and phase 4 poses."
+  },
+  "global_dna_anchor_en": "Exact same stylized 3D plush collectible pink cat from the reference image: plump spherical sitting ball-shaped body covered in ultra-fine long fluffy hot-pink fur (#FC4DA2) with delicate pastel-pink hair tips (#FD98CF) and deep rose-magenta inner fur shadows (#CF1E63); soft pale blush-white crescent muzzle fur gradient (#FCE0EB) ONLY on the lower front face beneath the eyes (NEVER on the back or rear flanks); two small pointed triangular fluffy hot-pink ears; flat-topped deadpan half-lidded pure white eyes with sharp narrow vertical black slit pupils; four tiny round stubby hot-pink furry paws (NEVER skin-colored or white paws); ONE single thick fluffy hot-pink question-mark (?) tail rooted dead-center on the upper back between the ears. Pure seamless #FFFFFF solid white studio photography background, soft diffuse overhead studio lighting with subtle soft contact shadow under paws, zero extra objects, zero text, zero watermark, full uncropped silhouette centered cleanly with generous white margin.",
+  "global_negative_en": "extra characters, second tail, two tails, forked tail, tail curling to wrong side, white or pale fur patch on back or rear flanks, skin-colored paws, white paws, long human arms or legs, visible cat mouth or nose button or whiskers (except explicit speaking states M1-M3), smiling mouth, red lips, teeth, tongue, collar, bell, scarf, bow, oversized anime sparkling eyes, glossy plastic PVC texture, smooth clay without long fur strands, colored or gray studio backdrop, cropped tail tip, horizontal mirror flip, text, watermark, grid, multiple views in one image",
+  "total_jobs": 26,
+  "jobs": [
+    {
+      "id": "C-V04",
+      "phase": 1,
+      "priority": "P0-Gate1-Anchor",
+      "category": "01-六视图",
+      "name_zh": "04-背面",
+      "orientation_tag": "back",
+      "mouth_mode": "mouthless_back_view",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/04-背面-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/04-背面-RGBA.png",
+      "prompt_en": "STRICT FULL 180-DEGREE BACK VIEW (rear orthographic studio turnaround) of the exact same stylized 3D fluffy round hot-pink cat from the reference image, seen directly from behind while sitting. The entire spherical back and back of the head are 100% solid long fluffy hot-pink fur (#FC4DA2, pastel-pink tips #FD98CF, deep rose crevices #CF1E63) with ABSOLUTELY NO white or pale muzzle fur anywhere on the back. The backs of the two small pointed pink ears sit symmetrically at top-left and top-right of the round head dome. Two tiny round pink hind paw tips tuck subtly at the bottom rear edge resting on the white studio floor. CRITICAL TAIL GEOMETRY FROM BEHIND: ONE single thick fluffy hot-pink question-mark tail emerges cleanly from the exact center-back spine directly between the two ears, rises curving gently up-and-left first, then arches smoothly over the top to the viewer's RIGHT side so the rounded fluffy tail tip hangs downward on the viewer's RIGHT (exact 3D back-view projection of the reference front view's left-hanging tail). No eyes visible, no face visible, no collar, no extra tail. Pure #FFFFFF seamless studio background, soft even diffuse studio lighting, subtle pale contact shadow directly beneath the sitting body, full figure centered cleanly with generous white margin.",
+      "negative_en": "eyes visible, face visible, white or pale crescent fur on back, second tail, tail tip hanging on viewer's left, tail rooted at bottom waist instead of center-back between ears, collar, bell, gray backdrop, cropped tail, text, watermark"
+    },
+    {
+      "id": "C-V02",
+      "phase": 1,
+      "priority": "P0-Gate1-Anchor",
+      "category": "01-六视图",
+      "name_zh": "02-左前45度",
+      "orientation_tag": "noseScreenL_45",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/02-左前45度-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/02-左前45度-RGBA.png",
+      "prompt_en": "FRONT-LEFT 45-DEGREE THREE-QUARTER VIEW (character's face and nose angled 45 degrees toward viewer's LEFT) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Plump spherical long-fur hot-pink body (#FC4DA2, #FD98CF tips, #CF1E63 shade); soft pale blush-white crescent muzzle fur gradient (#FCE0EB) ONLY on the lower front face turned 45 degrees left, while the visible rear-right flank of the spherical body is solid fluffy hot pink with zero white fur. Flat-topped deadpan half-lidded pure white eyes with sharp vertical black pupils looking calmly toward viewer's left, completely MOUTHLESS and nose-less smooth fluffy lower face. Two small pointed hot-pink ears in 3/4 perspective. Two tiny round hot-pink front paws planted flat on the floor toward the left, with one tiny round pink rear paw subtly tucked near the bottom-right. CRITICAL 3D TAIL GEOMETRY: ONE thick fluffy hot-pink question-mark (?) tail rooted center-back right behind the ears (slightly right of head center in this 3/4 view), arching gracefully backward-and-up toward viewer's right, then curving forward over the top to hang its fluffy rounded tip down on the viewer's LEFT above the forehead. Pure #FFFFFF seamless studio background, soft diffuse studio lighting, subtle contact shadow under paws, full uncropped figure centered with generous white margin.",
+      "negative_en": "facing right, front dead-on view, white fur extending onto rear flank, visible cat mouth, whiskers, skin-colored paws, second tail, tail tip flipping to viewer's right, collar, anime big eyes, glossy plastic, gray background, cropped tail, text, watermark"
+    },
+    {
+      "id": "C-V03",
+      "phase": 2,
+      "priority": "P1-SixViews",
+      "category": "01-六视图",
+      "name_zh": "03-左侧90度",
+      "orientation_tag": "noseScreenL_90",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/03-左侧90度-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/03-左侧90度-RGBA.png",
+      "prompt_en": "PURE 90-DEGREE LEFT SIDE PROFILE VIEW (character facing directly toward viewer's LEFT) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. The round fluffy hot-pink body (#FC4DA2, #FD98CF tips, #CF1E63 deep fur) sits cleanly in true side profile with the face on the LEFT edge and the rounded solid hot-pink back on the RIGHT edge. One flat-topped deadpan half-lidded white eye with crisp vertical black pupil seen in clean side profile near the upper-left face; delicate pale blush-white muzzle fur gradient (#FCE0EB) ONLY on the lower-left front face directly under the eye (ZERO white fur on the side or back). Completely MOUTHLESS soft round furry face profile with no protruding cat snout. Small pointed pink ears perched on top of the head dome (near ear in front, far ear slightly behind). Tiny round hot-pink front paw planted flat on bottom-left and tiny round hot-pink hind paw tucked neatly on bottom-right. CRITICAL SIDE-PROFILE TAIL GEOMETRY: ONE thick fluffy hot-pink question-mark tail rises cleanly from center-back directly behind the ears, first arches slightly BACKWARD (toward viewer's RIGHT) and upward, then curves gracefully FORWARD (toward viewer's LEFT) over the top so its rounded fluffy tip hangs downward over the upper-center/head in a volumetric question-mark hook. Pure #FFFFFF seamless studio background, soft diffuse studio lighting, subtle contact shadow under paws, centered cleanly with generous white margin.",
+      "negative_en": "facing right, three-quarter view showing both eyes, protruding long cat snout, visible mouth, white fur on back or flank, skin-colored paws, second tail, straight vertical tail without backward arch and forward curl, collar, gray backdrop, cropped tail, text, watermark"
+    },
+    {
+      "id": "C-V05",
+      "phase": 2,
+      "priority": "P1-SixViews",
+      "category": "01-六视图",
+      "name_zh": "05-右前45度",
+      "orientation_tag": "noseScreenR_45",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/05-右前45度-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/05-右前45度-RGBA.png",
+      "prompt_en": "FRONT-RIGHT 45-DEGREE THREE-QUARTER VIEW (character's face and nose angled 45 degrees toward viewer's RIGHT — true 3D rotation, NOT a horizontal mirror flip) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Plump spherical long-fur hot-pink body (#FC4DA2, #FD98CF tips, #CF1E63 shade); soft pale blush-white crescent muzzle fur gradient (#FCE0EB) ONLY on the lower front face turned 45 degrees right, while the visible rear-left flank is solid fluffy hot pink with zero white fur. Flat-topped deadpan half-lidded pure white eyes with sharp vertical black pupils looking calmly toward viewer's right, completely MOUTHLESS smooth fluffy lower face. Two small pointed hot-pink ears in 3/4 perspective. Two tiny round hot-pink front paws planted flat on the floor toward the right, with one tiny round pink rear paw subtly tucked near the bottom-left. CRITICAL ASYMMETRIC 3D TAIL GEOMETRY (DO NOT MIRROR): ONE thick fluffy hot-pink question-mark (?) tail rooted center-back right behind the ears (slightly left of head center in this view), rising upward behind the head and arching prominently out to the viewer's LEFT so the fluffy rounded tail tip hangs downward clearly on the viewer's LEFT side (closer to camera on the left flank, NEVER flipping the tip to the right!). Pure #FFFFFF seamless studio background, soft diffuse studio lighting, subtle contact shadow under paws, centered cleanly with generous white margin.",
+      "negative_en": "facing left, horizontal mirror flip of left 45 view, tail tip hanging on viewer's right, white fur on back or rear flank, visible cat mouth, whiskers, skin-colored paws, second tail, collar, anime sparkling eyes, gray background, cropped tail, text, watermark"
+    },
+    {
+      "id": "C-V06",
+      "phase": 2,
+      "priority": "P1-SixViews",
+      "category": "01-六视图",
+      "name_zh": "06-右侧90度",
+      "orientation_tag": "noseScreenR_90",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/06-右侧90度-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/01-六视图/06-右侧90度-RGBA.png",
+      "prompt_en": "PURE 90-DEGREE RIGHT SIDE PROFILE VIEW (character facing directly toward viewer's RIGHT) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. The round fluffy hot-pink body (#FC4DA2, #FD98CF tips, #CF1E63 deep fur) sits cleanly in true side profile with the face on the RIGHT edge and the rounded solid hot-pink back on the LEFT edge. One flat-topped deadpan half-lidded white eye with crisp vertical black pupil seen in clean side profile near the upper-right face; delicate pale blush-white muzzle fur gradient (#FCE0EB) ONLY on the lower-right front face directly under the eye (ZERO white fur on the side or back). Completely MOUTHLESS soft round furry face profile with no protruding cat snout. Small pointed pink ears perched on top of the head dome (near ear in front, far ear slightly behind). Tiny round hot-pink front paw planted flat on bottom-right and tiny round hot-pink hind paw tucked neatly on bottom-left. CRITICAL SIDE-PROFILE TAIL GEOMETRY: ONE thick fluffy hot-pink question-mark tail rises cleanly from center-back directly behind the ears, first arches slightly BACKWARD (toward viewer's LEFT) and upward, then curves gracefully FORWARD (toward viewer's RIGHT) over the top with its rounded fluffy tip hanging downward over the upper-center/head in a volumetric question-mark hook. Pure #FFFFFF seamless studio background, soft diffuse studio lighting, subtle contact shadow under paws, centered cleanly with generous white margin.",
+      "negative_en": "facing left, three-quarter view showing both eyes, protruding cat snout, visible mouth, white fur on back or flank, skin-colored paws, second tail, straight tail without backward arch and forward curl, collar, gray backdrop, cropped tail, text, watermark"
+    },
+    {
+      "id": "C-E02",
+      "phase": 3,
+      "priority": "P2-Expressions",
+      "category": "02-表情视线与开口态",
+      "name_zh": "02-注意斜看",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/02-注意斜看-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/02-注意斜看-RGBA.png",
+      "prompt_en": "FRONT VIEW expression variant 'Attentive Side-Glance' (注意斜看) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Keep the exact same sitting silhouette, hot-pink long fur (#FC4DA2/#FD98CF/#CF1E63), pale blush-white crescent muzzle fur (#FCE0EB), tiny round pink front paws planted flat, and thick fluffy pink question-mark (?) tail rooted center-back between ears arching slightly right then curving down to viewer's LEFT. EXPRESSION CHANGE ONLY: both narrow vertical black pupils shift noticeably to the viewer's LEFT inside the flat-topped half-lidded white eyes in a cool observant side-eye glance; the viewer's-left pink ear perks very slightly upward and outward (~5 degrees) with quiet alertness; completely MOUTHLESS deadpan expression. Pure #FFFFFF seamless studio background, soft diffuse lighting, identical framing and proportions to reference.",
+      "negative_en": "visible mouth, smiling, raised eyebrows, big cartoon eyes, tail tip flipping right, second tail, skin-colored paws, body turned away, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-E03",
+      "phase": 3,
+      "priority": "P2-Expressions",
+      "category": "02-表情视线与开口态",
+      "name_zh": "03-疑惑单耳转",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/03-疑惑单耳转-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/03-疑惑单耳转-RGBA.png",
+      "prompt_en": "FRONT VIEW expression variant 'Puzzled Single-Ear Swivel' (疑惑单耳转) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Keep the exact same round fluffy hot-pink sitting body (#FC4DA2/#FD98CF/#CF1E63), pale crescent muzzle fur (#FCE0EB), tiny round pink front paws planted flat, and thick fluffy pink question-mark (?) tail rooted center-back arching slightly right and curling down to viewer's LEFT (tail tip subtly lifted 5% higher in quiet curiosity). EXPRESSION CHANGE: restrained puzzled look — the viewer's-right pink ear swivels and tilts gently outward (~12 degrees) while the viewer's-left ear stays upright; subtle asymmetrical half-lidded eyes (one flat upper lid very slightly higher by a hair while the other stays coolly squinted) with vertical black pupils gazing curiously slightly up-left; completely MOUTHLESS deadpan expression, no floating question mark graphics. Pure #FFFFFF seamless studio background, soft diffuse studio lighting.",
+      "negative_en": "floating question mark icon, visible mouth, cartoon furrowed eyebrows, exaggerated tilt, big anime eyes, tail tip flipping right, second tail, skin-colored paws, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-E04",
+      "phase": 3,
+      "priority": "P2-Expressions",
+      "category": "02-表情视线与开口态",
+      "name_zh": "04-专注俯视",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/04-专注俯视-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/04-专注俯视-RGBA.png",
+      "prompt_en": "FRONT VIEW expression variant 'Focused Downward Gaze' (专注俯视) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Keep the exact same round fluffy hot-pink sitting body (#FC4DA2/#FD98CF/#CF1E63), pale crescent muzzle fur (#FCE0EB), tiny round pink front paws planted flat, and thick fluffy pink question-mark (?) tail rooted center-back between ears arching slightly right then curving down to viewer's LEFT. EXPRESSION CHANGE: head subtly bowed very slightly forward-down (~5 degrees), both small pink ears angled subtly forward in calm concentration, flat-topped half-lidded white eyes narrowed slightly with both sharp vertical black pupils directed intently downward toward the ground in front of the paws; completely MOUTHLESS calm focused expression. Pure #FFFFFF seamless studio background, soft diffuse studio lighting.",
+      "negative_en": "angry eyebrows, visible mouth, looking upward, closed eyes, tail tip flipping right, second tail, skin-colored paws, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-E05",
+      "phase": 3,
+      "priority": "P2-Expressions",
+      "category": "02-表情视线与开口态",
+      "name_zh": "05-发现提神",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/05-发现提神-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/05-发现提神-RGBA.png",
+      "prompt_en": "FRONT VIEW expression variant 'Quiet Discovery / Perked Up' (发现提神) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Keep the exact same round fluffy hot-pink sitting body (#FC4DA2/#FD98CF/#CF1E63), pale crescent muzzle fur (#FCE0EB), tiny round pink front paws planted flat, and thick fluffy pink question-mark (?) tail rooted center-back arching slightly right and curving down to viewer's LEFT (tail silhouette crisp and alertly perked upright). EXPRESSION CHANGE: subtle restrained 'aha' alertness while keeping its deadpan cool personality — upper flat eyelids lift slightly higher (showing ~20% more white sclera than neutral, still sleek and understated, NEVER giant anime eyes), sharp vertical black pupils crisp and attentive looking straight ahead, both small pointed pink ears perked sharply upright; completely MOUTHLESS face. Pure #FFFFFF seamless studio background, soft diffuse studio lighting.",
+      "negative_en": "oversized anime sparkling eyes, star eyes, open shocked mouth, smiling mouth, floating exclamation mark, tail tip flipping right, second tail, skin-colored paws, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-E06",
+      "phase": 3,
+      "priority": "P2-Expressions",
+      "category": "02-表情视线与开口态",
+      "name_zh": "06-慢闭眼",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/06-慢闭眼-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/06-慢闭眼-RGBA.png",
+      "prompt_en": "FRONT VIEW expression variant 'Serene Slow Closed Eyes' (慢闭眼) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Keep the exact same round fluffy hot-pink sitting body (#FC4DA2/#FD98CF/#CF1E63), pale blush-white crescent muzzle fur (#FCE0EB), small pointed pink ears slightly relaxed, tiny round pink front paws planted flat, and thick fluffy pink question-mark (?) tail rooted center-back between ears arching slightly right then curving down to viewer's LEFT. EXPRESSION CHANGE: both eyes are gently and fully closed into two clean subtle dark horizontal-curved eyelid seams nestled softly into the fluffy pink face fur (peaceful unbothered slow-blink expression, NO happy smiling ^ ^ arcs, NO open eye white visible), completely MOUTHLESS face. Pure #FFFFFF seamless studio background, soft diffuse studio lighting.",
+      "negative_en": "open eyes, white sclera visible, happy anime smiling eyes ^ ^, visible mouth, sleeping zzz icons, tail tip flipping right, second tail, skin-colored paws, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-G02",
+      "phase": 3,
+      "priority": "P3-GazeBlink",
+      "category": "02-表情视线与开口态",
+      "name_zh": "视线-左看",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/视线-左看-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/视线-左看-RGBA.png",
+      "prompt_en": "PIXEL-CONSISTENT GAZE VARIANT 'Look Left' (视线-左看) of the reference front-view fluffy round hot-pink sitting cat. Keep the entire body, fur, ears, pale crescent muzzle (#FCE0EB), tiny round pink paws, flat-topped deadpan half-lidded eye openings, mouthless face, and left-hanging pink question-mark (?) tail 100% IDENTICAL to the reference image. ONLY change the eye pupils: shift BOTH narrow vertical black pupils cleanly to the viewer's LEFT corner of each white eye (looking steadily to the left). Pure #FFFFFF seamless studio background, identical lighting and framing.",
+      "negative_en": "head turned, body rotated, changed tail shape, visible mouth, pupils looking center or right, anime sparkling eyes, second tail, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-G03",
+      "phase": 3,
+      "priority": "P3-GazeBlink",
+      "category": "02-表情视线与开口态",
+      "name_zh": "视线-右看",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/视线-右看-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/视线-右看-RGBA.png",
+      "prompt_en": "PIXEL-CONSISTENT GAZE VARIANT 'Look Right' (视线-右看) of the reference front-view fluffy round hot-pink sitting cat. Keep the entire body, fur, ears, pale crescent muzzle (#FCE0EB), tiny round pink paws, flat-topped deadpan half-lidded eye openings, mouthless face, and left-hanging pink question-mark (?) tail (tip MUST remain hanging on viewer's LEFT, DO NOT flip!) 100% IDENTICAL to the reference image. ONLY change the eye pupils: shift BOTH narrow vertical black pupils cleanly to the viewer's RIGHT corner of each white eye (looking steadily to the right). Pure #FFFFFF seamless studio background, identical lighting and framing.",
+      "negative_en": "head turned, horizontal mirror flip, tail tip flipping right, visible mouth, pupils looking center or left, anime sparkling eyes, second tail, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-G04",
+      "phase": 3,
+      "priority": "P3-GazeBlink",
+      "category": "02-表情视线与开口态",
+      "name_zh": "视线-上看",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/视线-上看-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/视线-上看-RGBA.png",
+      "prompt_en": "PIXEL-CONSISTENT GAZE VARIANT 'Look Up' (视线-上看) of the reference front-view fluffy round hot-pink sitting cat. Keep the entire body, fur, ears, pale crescent muzzle (#FCE0EB), tiny round pink paws, mouthless face, and left-hanging pink question-mark (?) tail 100% IDENTICAL to the reference image. ONLY change the eye gaze: both narrow vertical black pupils shift upward right beneath the flat upper eyelids, revealing more clean pure white sclera along the bottom of both eyes (deadpan upward glance). Pure #FFFFFF seamless studio background, identical lighting and framing.",
+      "negative_en": "head tilted far back, visible mouth, pupils looking down, anime sparkling eyes, tail tip flipping right, second tail, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-G05",
+      "phase": 3,
+      "priority": "P3-GazeBlink",
+      "category": "02-表情视线与开口态",
+      "name_zh": "视线-下看",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/视线-下看-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/视线-下看-RGBA.png",
+      "prompt_en": "PIXEL-CONSISTENT GAZE VARIANT 'Look Down' (视线-下看) of the reference front-view fluffy round hot-pink sitting cat. Keep the entire body, fur, ears, pale crescent muzzle (#FCE0EB), tiny round pink paws, mouthless face, and left-hanging pink question-mark (?) tail 100% IDENTICAL to the reference image. ONLY change the eye gaze: both narrow vertical black pupils shift cleanly downward toward the lower rim of each half-lidded white eye, with upper flat lids subtly lowered a millimeter (deadpan downward glance). Pure #FFFFFF seamless studio background, identical lighting and framing.",
+      "negative_en": "closed eyes, visible mouth, pupils looking up, anime sparkling eyes, tail tip flipping right, second tail, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-B01",
+      "phase": 3,
+      "priority": "P3-GazeBlink",
+      "category": "02-表情视线与开口态",
+      "name_zh": "眨眼-半闭",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/眨眼-半闭-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/眨眼-半闭-RGBA.png",
+      "prompt_en": "PIXEL-CONSISTENT BLINK MID-FRAME 'Half-Closed Blink' (眨眼-半闭) of the reference front-view fluffy round hot-pink sitting cat. Keep the entire body, fur, ears, pale crescent muzzle (#FCE0EB), tiny round pink paws, mouthless face, and left-hanging pink question-mark (?) tail 100% IDENTICAL to the reference image. ONLY change the eyelids: both flat pink furry upper eyelids lower halfway further down over the white eyes, leaving only thin horizontal slits of pure white sclera with the lower halves of the vertical black pupils barely visible (mid-blink transition frame). Pure #FFFFFF seamless studio background, identical lighting and framing.",
+      "negative_en": "fully open eyes, fully closed eyes with zero white visible, visible mouth, tail tip flipping right, second tail, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-B02",
+      "phase": 3,
+      "priority": "P3-GazeBlink",
+      "category": "02-表情视线与开口态",
+      "name_zh": "眨眼-全闭",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/眨眼-全闭-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/眨眼-全闭-RGBA.png",
+      "prompt_en": "PIXEL-CONSISTENT BLINK FULL-CLOSED FRAME 'Fully Closed Blink' (眨眼-全闭) of the reference front-view fluffy round hot-pink sitting cat. Keep the entire body, fur, ears, pale crescent muzzle (#FCE0EB), tiny round pink paws, mouthless face, and left-hanging pink question-mark (?) tail 100% IDENTICAL to the reference image. ONLY change the eyelids: both eyes are completely shut into two crisp minimalist flat horizontal dark lash lines seamlessly nestled in the pink face fur (neutral deadpan blink frame, zero white sclera showing, NOT smiling upward curves). Pure #FFFFFF seamless studio background, identical lighting and framing.",
+      "negative_en": "open eyes, white sclera visible, happy smiling ^ ^ eyes, visible mouth, tail tip flipping right, second tail, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-M01",
+      "phase": 3,
+      "priority": "P2-Speaking",
+      "category": "02-表情视线与开口态",
+      "name_zh": "开口-M1-微张耳动",
+      "orientation_tag": "front",
+      "mouth_mode": "speaking_hidden_mouth_subtle",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/开口-M1-微张耳动-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/开口-M1-微张耳动-RGBA.png",
+      "prompt_en": "FRONT VIEW male-voice speaking state 'M1 Subtle Parted Hidden Mouth + Ear Twitch' (开口-M1-微张耳动) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Keep the exact same round fluffy hot-pink body (#FC4DA2/#FD98CF/#CF1E63), pale blush-white crescent muzzle fur (#FCE0EB), deadpan half-lidded white eyes with vertical black pupils, tiny round pink front paws planted flat, and thick fluffy pink question-mark (?) tail rooted center-back curving down to viewer's LEFT. SPEAKING DETAIL (RESTRAINED MALE VOICE PERSONA): nestled discreetly in the soft shaded hollow between the pink face fur and the upper curve of the pale muzzle crescent is a VERY TINY, understated dark rose-shadow micro-mouth slightly parted (only a few millimeters wide, soft fur-rimmed dark opening, NO protruding cat snout, NO red human lips, NO teeth, NO tongue, NO smile); paired with a subtle ~8-degree outward swivel of the viewer's-left pink ear as if calmly chiming in. Pure #FFFFFF seamless studio background, soft diffuse studio lighting.",
+      "negative_en": "big open mouth, cartoon shouting mouth, teeth, tongue, human red lips, protruding cat snout or w-shaped cat mouth, whiskers, smiling expression, tail tip flipping right, second tail, skin-colored paws, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-M02",
+      "phase": 3,
+      "priority": "P2-Speaking",
+      "category": "02-表情视线与开口态",
+      "name_zh": "开口-M2-圆嘴吐槽摆尾",
+      "orientation_tag": "front",
+      "mouth_mode": "speaking_hidden_mouth_round",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/开口-M2-圆嘴吐槽摆尾-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/开口-M2-圆嘴吐槽摆尾-RGBA.png",
+      "prompt_en": "FRONT VIEW male-voice speaking state 'M2 Small Round Dry-Wit Mouth + Tail Sway' (开口-M2-圆嘴吐槽摆尾) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Keep the exact same round fluffy hot-pink body (#FC4DA2/#FD98CF/#CF1E63), pale blush-white crescent muzzle fur (#FCE0EB), tiny round pink front paws planted flat, and deadpan cool personality. SPEAKING DETAIL (RESTRAINED MALE DRY-WIT PERSONA): tucked discreetly into the fluffy fur shadow just above the pale crescent muzzle is a tiny, restrained small round dark 'o' speaking mouth (softly framed by surrounding pink fur, NO red lips, NO teeth, NO tongue, NO protruding snout); flat-topped half-lidded white eyes cast a dry deadpan side-glance slightly toward viewer's left; the thick fluffy pink question-mark (?) tail rooted center-back between the ears sways subtly further outward to the viewer's LEFT in mid-remark (tail tip STILL hanging clearly on viewer's LEFT side, NEVER flipping right!). Pure #FFFFFF seamless studio background, soft diffuse studio lighting.",
+      "negative_en": "wide open laughing mouth, cartoon shouting, teeth, tongue, human lips, protruding cat snout, smiling cheeks, tail tip flipping to viewer's right, second tail, skin-colored paws, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-M03",
+      "phase": 3,
+      "priority": "P2-Speaking",
+      "category": "02-表情视线与开口态",
+      "name_zh": "开口-M3-轻叹收口",
+      "orientation_tag": "front",
+      "mouth_mode": "speaking_hidden_mouth_settle",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/开口-M3-轻叹收口-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/02-表情视线与开口态/开口-M3-轻叹收口-RGBA.png",
+      "prompt_en": "FRONT VIEW male-voice speaking state 'M3 Soft Exhale / Closing Mouth' (开口-M3-轻叹收口) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Keep the exact same round fluffy hot-pink body (#FC4DA2/#FD98CF/#CF1E63), pale blush-white crescent muzzle fur (#FCE0EB), tiny round pink front paws planted flat, and thick fluffy pink question-mark (?) tail rooted center-back curving gently down to viewer's LEFT in a relaxed settling curve. SPEAKING DETAIL (RESTRAINED EXHALE): half-lidded flat upper eyelids slightly heavier and more relaxed (~10% droopier than neutral), small pink ears relaxed slightly lower, and an ultra-subtle tiny nearly-closed short dark mouth crease barely visible in the soft fur shadow just above the pale crescent muzzle (as if finishing a dry deadpan remark with a quiet sigh; NO lips, NO teeth, NO frowning cartoon mouth). Pure #FFFFFF seamless studio background, soft diffuse studio lighting.",
+      "negative_en": "wide open mouth, exaggerated sad frown, crying, teeth, tongue, red lips, protruding snout, tail tip flipping right, second tail, skin-colored paws, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-A02",
+      "phase": 4,
+      "priority": "P4-Poses",
+      "category": "03-高频动作",
+      "name_zh": "02-左看尾停",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/02-左看尾停-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/02-左看尾停-RGBA.png",
+      "prompt_en": "FULL-BODY ACTION POSE 'Look Left & Tail Poised Still' (左看尾停) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Sitting front-facing with two tiny round pink front paws planted firmly flat on the white studio floor, head subtly angled ~6 degrees toward viewer's left, flat-topped deadpan half-lidded white eyes shifting both sharp vertical black pupils steadily to viewer's LEFT (as if watching a partner standing on the left), viewer's-left pink ear rotated slightly outward (~8 degrees) listening intently, completely MOUTHLESS face with pale crescent muzzle fur (#FCE0EB). ONE thick fluffy pink question-mark (?) tail rooted center-back between the ears arches up and holds poised slightly further to the viewer's LEFT with its rounded fluffy tip paused hanging straight down on the LEFT side. Pure #FFFFFF seamless studio background, soft diffuse studio lighting, subtle contact shadow under paws, generous white margin.",
+      "negative_en": "visible mouth, body facing away, tail tip flipping to viewer's right, second tail, skin-colored paws, lifted paws, anime eyes, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-A03",
+      "phase": 4,
+      "priority": "P4-Poses",
+      "category": "03-高频动作",
+      "name_zh": "03-右看尾摆",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/03-右看尾摆-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/03-右看尾摆-RGBA.png",
+      "prompt_en": "FULL-BODY ACTION POSE 'Look Right & Tail Gentle Sway' (右看尾摆) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Sitting front-facing with two tiny round pink front paws planted flat on the studio floor, head subtly angled ~6 degrees toward viewer's right, flat-topped deadpan half-lidded white eyes shifting both sharp vertical black pupils steadily to viewer's RIGHT, viewer's-right pink ear subtly perked outward, completely MOUTHLESS face with pale crescent muzzle fur (#FCE0EB). CRITICAL TAIL RULE (DO NOT MIRROR): ONE thick fluffy pink question-mark (?) tail rooted center-back between the ears shows a lively graceful S-curve mid-sway with its plush arch sweeping slightly higher and wider while the rounded fluffy tail tip STILL hangs downward on the viewer's LEFT side (NEVER flipping the tail tip to viewer's right!). Pure #FFFFFF seamless studio background, soft diffuse studio lighting, subtle contact shadow under paws, generous white margin.",
+      "negative_en": "tail tip flipping to viewer's right, horizontal mirror flip, visible mouth, motion blur streaks, second tail, skin-colored paws, anime eyes, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-A04",
+      "phase": 4,
+      "priority": "P4-Poses",
+      "category": "03-高频动作",
+      "name_zh": "04-挥左爪",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/04-挥左爪-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/04-挥左爪-RGBA.png",
+      "prompt_en": "FULL-BODY ACTION POSE 'Tiny Deadpan Left-Paw Wave' (挥左爪) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Sitting front-facing on the pure white studio floor, the cat lifts its viewer's-LEFT tiny stubby round hot-pink furry paw gently upward beside its lower cheek in a small restrained deadpan wave/pat gesture (paw remains short, plump, round, and 100% covered in hot-pink fur #FC4DA2 with subtle tiny pink toe creases — NEVER a long arm, NEVER skin-colored, NEVER white!), while the viewer's-RIGHT tiny round hot-pink front paw stays planted firmly flat on the floor. Same flat-topped deadpan half-lidded white eyes with sharp vertical black pupils, pale crescent muzzle fur (#FCE0EB), completely MOUTHLESS face, and ONE thick fluffy pink question-mark (?) tail rooted center-back arching slightly right then hanging down to viewer's LEFT. Pure #FFFFFF seamless studio background, soft diffuse studio lighting, subtle contact shadow.",
+      "negative_en": "long human arm, skin-colored paw, white paw, claws, five fingers, visible mouth, smiling face, tail tip flipping right, second tail, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-A05",
+      "phase": 4,
+      "priority": "P4-Poses",
+      "category": "03-高频动作",
+      "name_zh": "05-挥右爪",
+      "orientation_tag": "front",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/05-挥右爪-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/05-挥右爪-RGBA.png",
+      "prompt_en": "FULL-BODY ACTION POSE 'Tiny Deadpan Right-Paw Wave' (挥右爪 — true pose, NOT a horizontal mirror flip!) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. Sitting front-facing on the pure white studio floor, the cat lifts its viewer's-RIGHT tiny stubby round hot-pink furry paw gently upward beside its lower cheek in a small restrained deadpan wave/point gesture (paw remains short, plump, round, and 100% covered in hot-pink fur #FC4DA2 with subtle tiny pink toe creases — NEVER a long arm, NEVER skin-colored, NEVER white!), while the viewer's-LEFT tiny round hot-pink front paw stays planted firmly flat on the floor. Same flat-topped deadpan half-lidded white eyes with sharp vertical black pupils, pale crescent muzzle fur (#FCE0EB), completely MOUTHLESS face. CRITICAL TAIL RULE: ONE thick fluffy pink question-mark (?) tail rooted center-back arching slightly right then hanging down to viewer's LEFT (tail tip MUST remain on viewer's LEFT!). Pure #FFFFFF seamless studio background, soft diffuse studio lighting, subtle contact shadow.",
+      "negative_en": "horizontal mirror flip, tail tip flipping to viewer's right, long human arm, skin-colored paw, white paw, claws, five fingers, visible mouth, smiling face, second tail, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-A06",
+      "phase": 4,
+      "priority": "P4-Poses",
+      "category": "03-高频动作",
+      "name_zh": "06-趴边探头俯视",
+      "orientation_tag": "front_peek_down",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/06-趴边探头俯视-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/06-趴边探头俯视-RGBA.png",
+      "prompt_en": "FULL-RES ACTION POSE 'Resting Paws on Edge & Peering Down' (趴边探头俯视) of the exact same stylized 3D fluffy round hot-pink cat from the reference image, designed for clean cutout placement along the top edge of a card or window frame. The cat leans forward resting its fluffy pale-crescent chin/chest and both tiny round hot-pink front paws planted side-by-side along a clean straight horizontal invisible ledge line (NO drawn box, table, wall, or prop — pure seamless #FFFFFF white studio background only!), peering calmly downward with flat-topped half-lidded white eyes and sharp vertical black pupils looking down, small pointed pink ears angled slightly forward, completely MOUTHLESS deadpan expression. Behind its ears at center-back, ONE thick fluffy hot-pink question-mark (?) tail rises cleanly, curving slightly right then arching left with its fluffy tip hanging downward on viewer's LEFT. Pure #FFFFFF studio background, soft diffuse studio lighting, zero props or furniture, full uncropped silhouette centered cleanly.",
+      "negative_en": "visible wooden ledge, table, wall, cardboard box, UI window border, visible mouth, skin-colored paws, white paws, tail tip flipping right, second tail, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-A07",
+      "phase": 4,
+      "priority": "P4-Poses",
+      "category": "03-高频动作",
+      "name_zh": "07-前倾好奇",
+      "orientation_tag": "front_lean_forward",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/07-前倾好奇-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/07-前倾好奇-RGBA.png",
+      "prompt_en": "FULL-BODY ACTION POSE 'Leaning Forward in Quiet Curiosity' (前倾好奇) of the exact same stylized 3D fluffy round hot-pink sitting cat from the reference image. The round fluffy hot-pink cat leans its upper body slightly forward toward the viewer with subtle weight shifted onto its two tiny round hot-pink front paws planted firmly side-by-side on the white floor (slight natural foreshortening showing the top of its fluffy pink head dome and attentive forward posture). Both small pointed pink ears perk slightly forward; flat-topped half-lidded white eyes are subtly more attentive (slightly brighter gaze, still cool deadpan, NOT cartoon wide eyes) with crisp vertical black pupils locked forward; soft pale blush-white crescent muzzle fur (#FCE0EB) clearly framed beneath the eyes; completely MOUTHLESS face. ONE thick fluffy hot-pink question-mark (?) tail rooted center-back between ears rises tall and leans subtly forward-left with its fluffy tip hanging cleanly on viewer's LEFT. Pure #FFFFFF seamless studio background, soft diffuse studio lighting, subtle contact shadow under paws.",
+      "negative_en": "jumping in mid-air, lying flat on belly, visible mouth, oversized anime eyes, skin-colored paws, tail tip flipping right, second tail, gray backdrop, text, watermark"
+    },
+    {
+      "id": "C-A08",
+      "phase": 4,
+      "priority": "P4-Poses",
+      "category": "03-高频动作",
+      "name_zh": "08-边缘半身退场",
+      "orientation_tag": "right_edge_peek_left",
+      "mouth_mode": "mouthless",
+      "aspect_ratio": "1:1",
+      "reference_images": [
+        "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/C-正面基准-白底.png"
+      ],
+      "output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/08-边缘半身退场-白底.png",
+      "rgba_output_path": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/02-粉猫/03-高频动作/08-边缘半身退场-RGBA.png",
+      "prompt_en": "EDGE-DOCKED HALF-BODY EXIT / STEP-ASIDE POSE 'Right-Edge Half-Body Peek Giving Space to Artwork' (边缘半身退场) of the exact same stylized 3D fluffy round hot-pink cat from the reference image. Designed to dock cleanly against the right margin of a video frame to leave 80% open room for artwork on the left: the cat is positioned flush against the RIGHT edge of the 1:1 pure white frame so its left 65% of body and full face peek cleanly out from the right border (its right flank naturally exits off the right edge of the canvas — NO drawn wall or door frame!). Face turned slightly toward viewer's left with flat-topped deadpan half-lidded white eyes and vertical black pupils glancing calmly to the viewer's LEFT toward the open white workspace, soft pale crescent muzzle fur (#FCE0EB), completely MOUTHLESS deadpan expression, pointed pink ears, one tiny round hot-pink front paw tucked near the bottom-right, and the thick fluffy hot-pink question-mark (?) tail rising from center-back behind ears arching left with its rounded fluffy tip curling visibly into the frame on the LEFT side of the cat's head. Pure seamless #FFFFFF white studio background across the entire left and upper area, soft diffuse studio lighting, zero props or walls.",
+      "negative_en": "drawn door frame, wall, curtain, border line, visible mouth, centered full body with empty margin on right, facing right away from canvas, tail tip flipping right, second tail, skin-colored paws, gray backdrop, text, watermark"
+    }
+  ]
+}

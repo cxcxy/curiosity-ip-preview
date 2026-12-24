@@ -1,0 +1,165 @@
+{
+  "pipeline_version": "2.0_highcraft_flow_blender",
+  "blender_version": "5.2.3 LTS",
+  "girl": {
+    "blend": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/BlueGirl_Master_v1.0.blend",
+    "glb": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/export/BlueGirl_v1.0.glb",
+    "glb_bytes": 17229896,
+    "engine": "CYCLES",
+    "bones": [
+      "Root",
+      "Pelvis",
+      "Spine",
+      "Chest",
+      "Neck",
+      "Head",
+      "YarnTip_01",
+      "YarnTip_02",
+      "YarnTip_03",
+      "Eye_L",
+      "Eye_R",
+      "Clavicle_L",
+      "UpperArm_L",
+      "Forearm_L",
+      "Hand_L",
+      "GripTarget_L",
+      "Clavicle_R",
+      "UpperArm_R",
+      "Forearm_R",
+      "Hand_R",
+      "GripTarget_R",
+      "Thigh_L",
+      "Shin_L",
+      "Foot_L",
+      "Thigh_R",
+      "Shin_R",
+      "Foot_R"
+    ],
+    "shape_keys": [
+      "Basis",
+      "Blink_L",
+      "Blink_R",
+      "Squint",
+      "Viseme_Closed",
+      "Viseme_SmallOpen",
+      "Viseme_Flat",
+      "Viseme_Round",
+      "Viseme_Ah"
+    ],
+    "bounds_rest": {
+      "min_x": -0.2918,
+      "max_x": 0.2918,
+      "min_y": -0.2686,
+      "max_y": 0.2686,
+      "min_z": -0.0,
+      "max_z": 1.0,
+      "width": 0.5836,
+      "depth": 0.5371,
+      "height": 1.0
+    }
+  },
+  "cat": {
+    "blend": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/PinkCat_Master_v1.0.blend",
+    "glb": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/export/PinkCat_v1.0.glb",
+    "glb_bytes": 1255932,
+    "engine": "CYCLES",
+    "bones": [
+      "Root",
+      "Body_Breath",
+      "Head",
+      "Ear_L",
+      "Ear_R",
+      "Eye_L",
+      "Eye_R",
+      "Tail_01",
+      "Tail_02",
+      "Tail_03",
+      "Tail_04",
+      "Tail_05",
+      "Tail_06",
+      "Tail_07",
+      "Tail_08",
+      "Tail_Ctrl_Root",
+      "Tail_Ctrl_Mid",
+      "Tail_Ctrl_Tip",
+      "PawLock_FL",
+      "PawLock_FR",
+      "Paw_BL",
+      "Paw_BR"
+    ],
+    "shape_keys": [
+      "Basis",
+      "Blink_L",
+      "Blink_R",
+      "Speak_Subtle",
+      "Speak_Round",
+      "Speak_Settle"
+    ],
+    "bounds_rest": {
+      "min_x": -0.185,
+      "max_x": 0.185,
+      "min_y": -0.1843,
+      "max_y": 0.1843,
+      "min_z": 0.0,
+      "max_z": 0.6,
+      "width": 0.37,
+      "depth": 0.3685,
+      "height": 0.6
+    }
+  },
+  "studio": {
+    "blend": "/Users/chenxu/Desktop/My/守住你的好奇心/IP母版/v1.0_蓝毛线女孩与粉猫/05-3D母版/DualIP_Studio_v1.0.blend",
+    "engine": "CYCLES",
+    "action": "D_Look_120f",
+    "action_slots": [
+      [
+        "OBArmature_BlueGirl",
+        "OBJECT"
+      ],
+      [
+        "KEBlueGirl_Keys",
+        "KEY"
+      ],
+      [
+        "OBArmature_PinkCat",
+        "OBJECT"
+      ],
+      [
+        "KEPinkCat_Keys",
+        "KEY"
+      ]
+    ],
+    "cameras": [
+      "Cam_Front",
+      "Cam_Left45",
+      "Cam_Right45",
+      "Cam_Back",
+      "Cam_Closeup_G",
+      "Cam_Closeup_C",
+      "Cam_Duo_1080p"
+    ],
+    "girl_bounds_duo": {
+      "min_x": -0.5268,
+      "max_x": 0.0568,
+      "min_y": -0.2686,
+      "max_y": 0.2686,
+      "min_z": -0.0,
+      "max_z": 1.0,
+      "width": 0.5836,
+      "depth": 0.5371,
+      "height": 1.0
+    },
+    "cat_bounds_duo": {
+      "min_x": 0.06,
+      "max_x": 0.43,
+      "min_y": -0.1743,
+      "max_y": 0.1943,
+      "min_z": 0.0,
+      "max_z": 0.6,
+      "width": 0.37,
+      "depth": 0.3685,
+      "height": 0.6
+    },
+    "height_ratio": 0.6
+  }
+}

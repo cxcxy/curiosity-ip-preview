@@ -1,0 +1,66 @@
+{
+  "status": "canonical_v1",
+  "assetVersion": "v1.0-blue-pink",
+  "sourceAnchor": "IP母版/v1.0_蓝毛线女孩与粉猫/00-基准源图/00-双人原始母图-1254.png",
+  "fps": 30,
+  "frames": 120,
+  "durationSec": 4.0,
+  "canvas": [1920, 1080],
+  "coordinates": "Screen origin top-left (0,0), x right, y down, px. Foot anchor maps canonical (627,1139) onto stage foot [x,y]. Head roll clockwise degrees. Gaze relative to neutral in iris widths. Tail offset relative to rest in cat ear heights. Ear turn outward degrees.",
+  "actors": {
+    "girl": {
+      "id": "G",
+      "name": "蓝毛线女孩",
+      "rgbaAsset": "00-基准源图/G-正面基准-RGBA.png",
+      "shadowAsset": "00-基准源图/G-正面接触阴影.png",
+      "srcCanvas": [1254, 1254],
+      "srcFootAnchor": [627, 1139],
+      "srcHeightPx": 982,
+      "foot": [600, 795],
+      "height": 600,
+      "pose": "neutral",
+      "viseme": "closed",
+      "tracks": {
+        "gazeX": [[0, 0], [33, 0], [38, 0.16], [119, 0.16]],
+        "gazeY": [[0, 0], [33, 0], [38, 0.10], [119, 0.10]],
+        "headRoll": [[0, 0], [39, 0], [52, 4.0], [92, 4.0], [113, 0], [119, 0]],
+        "strayTipLagDeg": [[0, 0], [41, 0], [54, 5.5], [94, 4.2], [115, 0], [119, 0]],
+        "blink": [[0, 0], [70, 0], [73, 1], [74, 1], [78, 0], [119, 0]],
+        "viseme": [[0, "closed"], [119, "closed"]]
+      }
+    },
+    "cat": {
+      "id": "C",
+      "name": "粉猫",
+      "voiceGender": "male",
+      "rgbaAsset": "00-基准源图/C-正面基准-RGBA.png",
+      "shadowAsset": "00-基准源图/C-正面接触阴影.png",
+      "srcCanvas": [1254, 1254],
+      "srcFootAnchor": [627, 1139],
+      "srcTotalHeightPx": 593,
+      "srcEarHeightPx": 409,
+      "foot": [1200, 795],
+      "restHeight": 360,
+      "earHeight": 248,
+      "heightRatioToGirl": 0.60,
+      "pose": "sit",
+      "mouthMode": "mouthless_default",
+      "tracks": {
+        "gazeX": [[0, 0], [12, 0], [17, -0.14], [119, -0.14]],
+        "earTurnL": [[0, 0], [14, 0], [20, 6.0], [28, 1.5], [108, 0], [119, 0]],
+        "tailTipX": [[0, 0], [18, 0], [30, -0.07], [42, -0.05], [90, -0.05], [113, 0], [119, 0]],
+        "blink": [[0, 0], [96, 0], [100, 1], [102, 1], [108, 0], [119, 0]]
+      }
+    }
+  },
+  "interpolation": "smoothstep s*s*(3-2*s) between numeric keys; step hold for discrete viseme keys",
+  "constraints": [
+    "feet_locked",
+    "ratio_60_percent",
+    "girl_stray_tip_upper_right_front",
+    "cat_tail_root_center_back",
+    "tail_tip_left_of_root",
+    "cat_mouthless_default",
+    "no_horizontal_flip"
+  ]
+}
