@@ -1,0 +1,42 @@
+{
+  "voices": {
+    "P1_G": "voice_kb72okr4pywf",
+    "P1_C": "voice_y03auiop4vnb",
+    "P2_G": "voice_2gnoeehup3nt",
+    "P2_C": "voice_ewkp6efng9b8",
+    "P3_G": "voice_r1rleskk43j4",
+    "P3_C": "voice_4est5rz4919c"
+  },
+  "plans": {
+    "P1": {
+      "girl_voice_id": "voice_kb72okr4pywf",
+      "cat_voice_id": "voice_y03auiop4vnb",
+      "solo_girl": "P1_solo_girl.mp3",
+      "solo_cat": "P1_solo_cat.mp3",
+      "duo_scene1": "P1_duo_scene1_cover.mp3",
+      "duo_scene1_dur": 17.34,
+      "duo_scene2": "P1_duo_scene2_intro.mp3",
+      "duo_scene2_dur": 17.35
+    },
+    "P2": {
+      "girl_voice_id": "voice_2gnoeehup3nt",
+      "cat_voice_id": "voice_ewkp6efng9b8",
+      "solo_girl": "P2_solo_girl.mp3",
+      "solo_cat": "P2_solo_cat.mp3",
+      "duo_scene1": "P2_duo_scene1_cover.mp3",
+      "duo_scene1_dur": 15.25,
+      "duo_scene2": "P2_duo_scene2_intro.mp3",
+      "duo_scene2_dur": 14.97
+    },
+    "P3": {
+      "girl_voice_id": "voice_r1rleskk43j4",
+      "cat_voice_id": "voice_4est5rz4919c",
+      "solo_girl": "P3_solo_girl.mp3",
+      "solo_cat": "P3_solo_cat.mp3",
+      "duo_scene1": "P3_duo_scene1_cover.mp3",
+      "duo_scene1_dur": 18.51,
+      "duo_scene2": "P3_duo_scene2_intro.mp3",
+      "duo_scene2_dur": 17.15
+    }
+  }
+}

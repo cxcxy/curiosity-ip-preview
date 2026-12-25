@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>守住你的好奇心 · 双 IP 声音设计盲选试听台（Google Gemini 3.8 Voice Design）</title>
+  <style>
+    :root {
+      --paper: #FAF7F2;
+      --white: #FFFFFF;
+      --ink: #101525;
+      --muted: #5B6376;
+      --line: #E6E0D6;
+      --blue: #0150E6;
+      --blue-soft: #EAF1FF;
+      --pink: #FC4DA2;
+      --pink-soft: #FFF0F7;
+      --teal: #0F766E;
+      --teal-soft: #E6F7F4;
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(16, 21, 37, 0.06);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 14.5px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1220px; margin: 0 auto; padding: 26px 20px 80px; }
+    header.hero {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px;
+      padding-bottom: 20px; border-bottom: 1px solid var(--line); position: relative;
+    }
+    header.hero::after {
+      content: ""; position: absolute; left: 0; bottom: -1px; width: 140px; height: 3px;
+      background: linear-gradient(90deg, var(--blue) 0 60%, var(--pink) 60% 100%); border-radius: 2px;
+    }
+    .eyebrow { font-size: 11.5px; font-weight: 700; letter-spacing: .09em; color: var(--blue); text-transform: uppercase; margin: 0 0 6px; }
+    h1 { margin: 0; font-size: clamp(22px, 3vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .sub { margin: 6px 0 0; color: var(--muted); font-size: 13.5px; }
+    .top-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn {
+      appearance: none; border: 1px solid var(--line); background: var(--white); color: var(--ink);
+      padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: .18s ease;
+    }
+    .btn:hover { border-color: var(--blue); color: var(--blue); }
+    .btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn.primary:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .btn.active-blind { background: var(--pink); color: #fff; border-color: var(--pink); }
+
+    /* Visual anchor strip: watch the 3D characters while listening */
+    .stage-panel {
+      margin-top: 22px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 18px 20px; box-shadow: var(--shadow);
+      display: grid; grid-template-columns: 320px 1fr; gap: 20px; align-items: center;
+    }
+    @media (max-width: 820px) { .stage-panel { grid-template-columns: 1fr; } }
+    .video-box {
+      background: #FFFFFF; border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+      position: relative; aspect-ratio: 16/9; display: flex; align-items: center; justify-content: center;
+    }
+    .video-box video { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .video-badge {
+      position: absolute; left: 10px; bottom: 10px; background: rgba(16,21,37,.78); color: #fff;
+      font-size: 11px; padding: 3px 9px; border-radius: 999px; backdrop-filter: blur(6px);
+    }
+    .duo-notes h2 { margin: 0 0 8px; font-size: 17px; }
+    .duo-notes p { margin: 0 0 10px; color: var(--muted); font-size: 13.5px; }
+    .char-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 12px;
+      font-size: 12.5px; border: 1px solid var(--line); background: var(--paper);
+    }
+    .chip img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; background: #fff; border: 1px solid var(--line); }
+    .chip.g strong { color: var(--blue); }
+    .chip.c strong { color: var(--pink); }
+
+    /* 3 Plan Cards */
+    .grid {
+      margin-top: 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+    }
+    @media (max-width: 1020px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--white); border: 1.5px solid var(--line); border-radius: var(--radius);
+      padding: 20px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 14px;
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .card.playing { border-color: var(--blue); box-shadow: 0 12px 32px rgba(1, 80, 230, 0.14); }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .tag {
+      display: inline-block; font-size: 11.5px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+      background: var(--blue-soft); color: var(--blue);
+    }
+    .tag.alt { background: var(--paper); color: var(--muted); border: 1px solid var(--line); }
+    .tag.hot { background: var(--pink-soft); color: var(--pink); }
+    .card h3 { margin: 8px 0 4px; font-size: 18px; line-height: 1.3; }
+    .card-desc { margin: 0; font-size: 13px; color: var(--muted); }
+
+    .voice-specs {
+      display: grid; grid-template-columns: 1fr; gap: 8px; background: var(--paper);
+      padding: 11px 12px; border-radius: 12px; font-size: 12.5px;
+    }
+    .v-row { display: flex; gap: 8px; align-items: baseline; }
+    .v-dot { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 8px; margin-top: 5px; }
+    .v-dot.g { background: var(--blue); }
+    .v-dot.c { background: var(--pink); }
+    .vid-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: var(--muted);
+      background: #fff; padding: 1px 6px; border-radius: 6px; border: 1px solid var(--line);
+    }
+
+    .track {
+      border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px; background: #fff;
+    }
+    .track-title {
+      display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;
+      font-size: 13px; font-weight: 700;
+    }
+    .track-title span.dur { font-weight: 500; font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+    audio { width: 100%; height: 36px; display: block; }
+    .solo-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .solo-btn {
+      border: 1px solid var(--line); background: var(--paper); border-radius: 10px; padding: 8px 10px;
+      font-size: 12.5px; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;
+      color: var(--ink); transition: .15s ease;
+    }
+    .solo-btn.g:hover, .solo-btn.g.on { background: var(--blue-soft); border-color: var(--blue); color: var(--blue); }
+    .solo-btn.c:hover, .solo-btn.c.on { background: var(--pink-soft); border-color: var(--pink); color: var(--pink); }
+
+    .blind-hide { transition: opacity .2s ease; }
+    body.blind-mode .blind-hide { display: none !important; }
+    body.blind-mode .blind-title-show { display: block !important; }
+    .blind-title-show { display: none; }
+
+    /* Script box */
+    .script-panel, .mixer-panel {
+      margin-top: 22px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 20px 22px; box-shadow: var(--shadow);
+    }
+    .script-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; }
+    @media (max-width: 780px) { .script-grid { grid-template-columns: 1fr; } }
+    .script-card { background: var(--paper); border-radius: 12px; padding: 14px 16px; font-size: 13.5px; }
+    .script-card h4 { margin: 0 0 8px; font-size: 14px; }
+    .line { margin: 6px 0; }
+    .spk { font-weight: 700; margin-right: 4px; }
+    .spk.g { color: var(--blue); }
+    .spk.c { color: var(--pink); }
+
+    /* 3x3 Cross Mixer & Vote */
+    .mixer-controls {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 12px;
+    }
+    select {
+      padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--paper);
+      font-size: 13.5px; color: var(--ink); font-weight: 600;
+    }
+    .mix-status { font-size: 13px; color: var(--teal); font-weight: 600; min-height: 20px; margin-top: 10px; }
+    .copy-toast {
+      margin-left: 8px; font-size: 12.5px; color: var(--teal); font-weight: 600;
+    }
+    footer { margin-top: 28px; text-align: center; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <p class="eyebrow">KEEP YOUR CURIOSITY · VOICE DESIGN AUDITION v1.0</p>
+      <h1>蓝毛线女孩 × 粉猫 · 二次元声音盲选试听台</h1>
+      <p class="sub">由 Google <code>gemini-3.8-flash-tts</code> Voice Design 原生捏造 · 全部音轨统一归一化至 <code>-16 LUFS</code>，建议戴耳机或手机外放直接盲听</p>
+    </div>
+    <div class="top-actions">
+      <button id="blindToggle" class="btn" type="button">🙈 开启盲听模式（隐藏标签）</button>
+      <a class="btn" href="../IP%E6%AF%8D%E7%89%88%E9%AA%8C%E6%94%B6%E6%80%BB%E8%A7%88.html">← 返回 IP 母版总览</a>
+    </div>
+  </header>
+
+  <section class="stage-panel">
+    <div class="video-box">
+      <video id="refVideo" src="../05-3D%E6%AF%8D%E7%89%88/renders/DualIP_4s_%E5%AF%B9%E8%A7%86%E6%B5%8B%E8%AF%95.mp4" autoplay loop muted playsinline></video>
+      <span class="video-badge">边看 3D 对视画面 · 边听声画贴合度</span>
+    </div>
+    <div class="duo-notes">
+      <h2>怎么听最准？（面向 20–30 岁二次元 / 潮玩审美）</h2>
+      <p>建议先点右上角「<strong>开启盲听模式</strong>」，盯着左侧 3D 画面依次听完 3 组「场景 1（改封面吐槽）」和「场景 2（对视开场）」，看哪一对让你觉得<strong>“这两个角色真的活了，而且没有播音腔和夹子音”</strong>。最下方还支持 <strong>3×3 自由混搭</strong>（例如把方案一的女孩配方案三的大叔猫）。</p>
+      <div class="char-chips">
+        <span class="chip g"><img src="../00-%E5%9F%BA%E5%87%86%E6%BA%90%E5%9B%BE/G-%E6%AD%A3%E9%9D%A2%E5%9F%BA%E5%87%86-%E7%99%BD%E5%BA%95.png" alt="蓝毛线女孩"><span><strong>蓝毛线女孩（G）</strong>：冷感半垂眼 · 克制好奇 · 话少有分量</span></span>
+        <span class="chip c"><img src="../00-%E5%9F%BA%E5%87%86%E6%BA%90%E5%9B%BE/C-%E6%AD%A3%E9%9D%A2%E5%9F%BA%E5%87%86-%E7%99%BD%E5%BA%95.png" alt="粉猫"><span><strong>粉猫（C，男声已确认）</strong>：热粉大毛球 + 死鱼眼无嘴 · 靠反差语气吐槽</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid" id="plansGrid">
+    <!-- Plan 1 -->
+    <article class="card" data-plan="P1">
+      <div class="card-head">
+        <div>
+          <span class="tag blind-hide">主推方案 · 均衡耐听</span>
+          <span class="tag alt blind-title-show">候选组合 01</span>
+          <h3 class="blind-hide">方案一｜清冷电波少女 × 懒散毒舌猫男</h3>
+          <h3 class="blind-title-show">盲听组合 01</h3>
+          <p class="card-desc blind-hide">高审美潮玩 + 冷幽默基准款，B 站 / 小红书 20–30 岁人群通杀。</p>
+        </div>
+      </div>
+      <div class="voice-specs blind-hide">
+        <div class="v-row"><span class="v-dot g"></span><div><strong>女孩</strong>：18–20岁清冷素瓷轻气声 <span class="vid-code">voice_kb72okr4pywf</span></div></div>
+        <div class="v-row"><span class="v-dot c"></span><div><strong>粉猫</strong>：24–26岁懒散口语吐槽男青年 <span class="vid-code">voice_y03auiop4vnb</span></div></div>
+      </div>
+      <div class="track">
+        <div class="track-title"><span>🎧 场景 1 · 改封面吐槽（双人对白）</span><span class="dur">17.3s</span></div>
+        <audio controls preload="metadata" src="audio/mp3/P1_duo_scene1_cover.mp3"></audio>
+      </div>
+      <div class="track">
+        <div class="track-title"><span>🎧 场景 2 · 对视开场金句（3 轮互动）</span><span class="dur">17.4s</span></div>
+        <audio controls preload="metadata" src="audio/mp3/P1_duo_scene2_intro.mp3"></audio>
+      </div>
+      <div class="solo-row">
+        <button class="solo-btn g" data-src="audio/mp3/P1_solo_girl.mp3" type="button">▶ 单听女孩</button>
+        <button class="solo-btn c" data-src="audio/mp3/P1_solo_cat.mp3" type="button">▶ 单听粉猫</button>
+      </div>
+    </article>
+
+    <!-- Plan 2 -->
+    <article class="card" data-plan="P2">
+      <div class="card-head">
+        <div>
+          <span class="tag alt blind-hide">备选 A · 青春轻漫番</span>
+          <span class="tag alt blind-title-show">候选组合 02</span>
+          <h3 class="blind-hide">方案二｜灵动轻漫少女 × 清亮傲娇少年猫</h3>
+          <h3 class="blind-title-show">盲听组合 02</h3>
+          <p class="card-desc blind-hide">更年轻明快、亲和力强，贴近独立日常动画与轻松二游搭档感。</p>
+        </div>
+      </div>
+      <div class="voice-specs blind-hide">
+        <div class="v-row"><span class="v-dot g"></span><div><strong>女孩</strong>：19–21岁清澈灵动不发嗲少女 <span class="vid-code">voice_2gnoeehup3nt</span></div></div>
+        <div class="v-row"><span class="v-dot c"></span><div><strong>粉猫</strong>：21–22岁清亮少年感傲娇吐槽 <span class="vid-code">voice_ewkp6efng9b8</span></div></div>
+      </div>
+      <div class="track">
+        <div class="track-title"><span>🎧 场景 1 · 改封面吐槽（双人对白）</span><span class="dur">15.3s</span></div>
+        <audio controls preload="metadata" src="audio/mp3/P2_duo_scene1_cover.mp3"></audio>
+      </div>
+      <div class="track">
+        <div class="track-title"><span>🎧 场景 2 · 对视开场金句（3 轮互动）</span><span class="dur">15.0s</span></div>
+        <audio controls preload="metadata" src="audio/mp3/P2_duo_scene2_intro.mp3"></audio>
+      </div>
+      <div class="solo-row">
+        <button class="solo-btn g" data-src="audio/mp3/P2_solo_girl.mp3" type="button">▶ 单听女孩</button>
+        <button class="solo-btn c" data-src="audio/mp3/P2_solo_cat.mp3" type="button">▶ 单听粉猫</button>
+      </div>
+    </article>
+
+    <!-- Plan 3 -->
+    <article class="card" data-plan="P3">
+      <div class="card-head">
+        <div>
+          <span class="tag hot blind-hide">备选 B · 极致反差钩子</span>
+          <span class="tag alt blind-title-show">候选组合 03</span>
+          <h3 class="blind-hide">方案三｜松弛丝绒御姐 × 磁性低音炮大叔猫</h3>
+          <h3 class="blind-title-show">盲听组合 03</h3>
+          <p class="card-desc blind-hide">热粉毛球配低沉大叔低音炮，前 3 秒记忆点拉满、评论区讨论度极高。</p>
+        </div>
+      </div>
+      <div class="voice-specs blind-hide">
+        <div class="v-row"><span class="v-dot g"></span><div><strong>女孩</strong>：25–27岁松弛低饱和策展御姐 <span class="vid-code">voice_r1rleskk43j4</span></div></div>
+        <div class="v-row"><span class="v-dot c"></span><div><strong>粉猫</strong>：34–36岁磁性低音炮反差大叔 <span class="vid-code">voice_4est5rz4919c</span></div></div>
+      </div>
+      <div class="track">
+        <div class="track-title"><span>🎧 场景 1 · 改封面吐槽（双人对白）</span><span class="dur">18.5s</span></div>
+        <audio controls preload="metadata" src="audio/mp3/P3_duo_scene1_cover.mp3"></audio>
+      </div>
+      <div class="track">
+        <div class="track-title"><span>🎧 场景 2 · 对视开场金句（3 轮互动）</span><span class="dur">17.2s</span></div>
+        <audio controls preload="metadata" src="audio/mp3/P3_duo_scene2_intro.mp3"></audio>
+      </div>
+      <div class="solo-row">
+        <button class="solo-btn g" data-src="audio/mp3/P3_solo_girl.mp3" type="button">▶ 单听女孩</button>
+        <button class="solo-btn c" data-src="audio/mp3/P3_solo_cat.mp3" type="button">▶ 单听粉猫</button>
+      </div>
+    </article>
+  </section>
+
+  <!-- 3x3 Cross-Plan Mixer & Decision Export -->
+  <section class="mixer-panel">
+    <h2 style="margin:0 0 6px;font-size:17px;">🎛️ 3×3 跨方案自由混搭 &amp; 一键复制选音结论</h2>
+    <p style="margin:0;color:var(--muted);font-size:13.5px;">不必死绑同一组！比如你喜欢「组合 01 的女孩 + 组合 03 的大叔粉猫」，选好后点「连播试听混搭效果」，满意后直接复制结果发给同伴或大昀即可锁定声音母带。</p>
+    <div class="mixer-controls">
+      <label>蓝毛线女孩：
+        <select id="pickGirl">
+          <option value="P1">组合 01 · 清冷电波少女 (voice_kb72okr4pywf)</option>
+          <option value="P2">组合 02 · 灵动轻漫少女 (voice_2gnoeehup3nt)</option>
+          <option value="P3">组合 03 · 松弛丝绒御姐 (voice_r1rleskk43j4)</option>
+        </select>
+      </label>
+      <label>粉猫男声：
+        <select id="pickCat">
+          <option value="P1">组合 01 · 懒散毒舌男青年 (voice_y03auiop4vnb)</option>
+          <option value="P2">组合 02 · 清亮傲娇少年 (voice_ewkp6efng9b8)</option>
+          <option value="P3">组合 03 · 磁性低音炮大叔 (voice_4est5rz4919c)</option>
+        </select>
+      </label>
+      <button id="playMixBtn" class="btn primary" type="button">▶ 连播试听混搭效果</button>
+      <button id="copyPickBtn" class="btn" type="button">📋 复制我的选音结论</button>
+      <span id="copyToast" class="copy-toast"></span>
+    </div>
+    <div id="mixStatus" class="mix-status"></div>
+  </section>
+
+  <!-- Unified Test Scripts -->
+  <section class="script-panel">
+    <h2 style="margin:0 0 4px;font-size:17px;">📝 本次三套方案统一试听剧本（同词公平对比）</h2>
+    <div class="script-grid">
+      <div class="script-card">
+        <h4>场景 1 · 改封面审美吐槽（贴合「同一张图，三种表达」）</h4>
+        <div class="line"><span class="spk g">蓝毛线女孩：</span>「同一张照片，只是把标题往下挪了两厘米。你看，画面的呼吸感，是不是突然就出来了？」</div>
+        <div class="line"><span class="spk c">粉猫（男声）：</span>「嗯，刚才那版看着像小区物业通知。现在这版嘛，行吧，勉强能让你发出去。」</div>
+      </div>
+      <div class="script-card">
+        <h4>场景 2 · 双 IP 对视开场互动（测试角色默契与气口）</h4>
+        <div class="line"><span class="spk c">粉猫（男声）：</span>「喂，又在发呆了。今天打算折腾什么好玩的？」</div>
+        <div class="line"><span class="spk g">蓝毛线女孩：</span>「不是发呆。我在想，为什么同一个东西，换个角度看，就完全不一样了。」</div>
+        <div class="line"><span class="spk c">粉猫（男声）：</span>「（轻笑）行，你的好奇心又上线了。走吧，带我看看。」</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    守住你的好奇心 · 双 IP 声音设计试听台 · 6 个持久化 Voice ID 均归档于 <code>09-声音设计与试听/audition_manifest.json</code> · 拍板后即可固化为唯一声音母带
+  </footer>
+</div>
+
+<audio id="soloPlayer" style="display:none"></audio>
+
+<script>
+(() => {
+  const allAudios = Array.from(document.querySelectorAll('audio'));
+  const soloPlayer = document.getElementById('soloPlayer');
+  const soloBtns = Array.from(document.querySelectorAll('.solo-btn'));
+  const cards = Array.from(document.querySelectorAll('.card'));
+  const blindToggle = document.getElementById('blindToggle');
+  const pickGirl = document.getElementById('pickGirl');
+  const pickCat = document.getElementById('pickCat');
+  const playMixBtn = document.getElementById('playMixBtn');
+  const copyPickBtn = document.getElementById('copyPickBtn');
+  const mixStatus = document.getElementById('mixStatus');
+  const copyToast = document.getElementById('copyToast');
+
+  let mixQueue = [];
+
+  function stopAll(except) {
+    mixQueue = [];
+    allAudios.forEach(a => { if (a !== except && !a.paused) a.pause(); });
+    soloBtns.forEach(b => b.classList.remove('on'));
+    cards.forEach(c => c.classList.remove('playing'));
+  }
+
+  allAudios.forEach(a => {
+    if (a === soloPlayer) return;
+    a.addEventListener('play', () => {
+      stopAll(a);
+      const card = a.closest('.card');
+      if (card) card.classList.add('playing');
+      mixStatus.textContent = '';
+    });
+    a.addEventListener('ended', () => {
+      const card = a.closest('.card');
+      if (card) card.classList.remove('playing');
+    });
+  });
+
+  soloBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const wasOn = btn.classList.contains('on') && !soloPlayer.paused;
+      stopAll(null);
+      if (wasOn) return;
+      btn.classList.add('on');
+      const card = btn.closest('.card');
+      if (card) card.classList.add('playing');
+      soloPlayer.src = btn.dataset.src;
+      soloPlayer.play();
+    });
+  });
+
+  soloPlayer.addEventListener('ended', () => {
+    if (mixQueue.length > 0) {
+      const next = mixQueue.shift();
+      mixStatus.textContent = next.label;
+      soloPlayer.src = next.src;
+      setTimeout(() => soloPlayer.play(), 280);
+    } else {
+      soloBtns.forEach(b => b.classList.remove('on'));
+      cards.forEach(c => c.classList.remove('playing'));
+      if (mixStatus.textContent) mixStatus.textContent = '✓ 混搭连播完成';
+    }
+  });
+
+  playMixBtn.addEventListener('click', () => {
+    stopAll(null);
+    const g = pickGirl.value;
+    const c = pickCat.value;
+    mixQueue = [{
+      src: `audio/mp3/${c}_solo_cat.mp3`,
+      label: `▶ 正在播放混搭第 2 句：粉猫（${c}）接话吐槽…`
+    }];
+    mixStatus.textContent = `▶ 正在播放混搭第 1 句：蓝毛线女孩（${g}）开场…`;
+    soloPlayer.src = `audio/mp3/${g}_solo_girl.mp3`;
+    soloPlayer.play();
+  });
+
+  blindToggle.addEventListener('click', () => {
+    const isBlind = document.body.classList.toggle('blind-mode');
+    blindToggle.classList.toggle('active-blind', isBlind);
+    blindToggle.textContent = isBlind ? '👀 关闭盲听模式（揭晓方案参数）' : '🙈 开启盲听模式（隐藏标签）';
+    Array.from(pickGirl.options).forEach((o, i) => {
+      o.textContent = isBlind ? `盲听组合 0${i+1} · 女孩声线` : o.dataset.full || o.textContent;
+    });
+    Array.from(pickCat.options).forEach((o, i) => {
+      o.textContent = isBlind ? `盲听组合 0${i+1} · 粉猫男声` : o.dataset.full || o.textContent;
+    });
+  });
+
+  Array.from(pickGirl.options).forEach(o => { o.dataset.full = o.textContent; });
+  Array.from(pickCat.options).forEach(o => { o.dataset.full = o.textContent; });
+
+  copyPickBtn.addEventListener('click', async () => {
+    const gTxt = pickGirl.options[pickGirl.selectedIndex].dataset.full;
+    const cTxt = pickCat.options[pickCat.selectedIndex].dataset.full;
+    const summary = `【守住你的好奇心 · 双 IP 声音选型】\n- 蓝毛线女孩（G）：${gTxt}\n- 粉猫男声（C）：${cTxt}`;
+    try {
+      await navigator.clipboard.writeText(summary);
+      copyToast.textContent = '✓ 已复制到剪贴板！';
+    } catch {
+      window.prompt('请手动复制你的选音结果：', summary);
+    }
+    setTimeout(() => { copyToast.textContent = ''; }, 3000);
+  });
+})();
+</script>
+</body>
+</html>
