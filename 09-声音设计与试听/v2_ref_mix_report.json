@@ -1,0 +1,15 @@
+{
+  "dry_dur": 41.97,
+  "mix_a": {
+    "file": "V2_ref_mix_BGM_A.mp3",
+    "dur": 44.62,
+    "lufs": "I:         -16.2 LUFS",
+    "peak": "Peak:       -4.3 dBFS"
+  },
+  "mix_b": {
+    "file": "V2_ref_mix_BGM_B.mp3",
+    "dur": 44.62,
+    "lufs": "I:         -16.3 LUFS",
+    "peak": "Peak:       -4.3 dBFS"
+  }
+}

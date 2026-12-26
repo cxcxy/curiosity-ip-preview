@@ -51,6 +51,23 @@
     .btn.primary:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
     .btn.active-blind { background: var(--pink); color: #fff; border-color: var(--pink); }
 
+    .featured-v2 {
+      margin-top: 22px; background: linear-gradient(135deg, #FFFFFF 0%, #F4F8FF 58%, #FFF4FA 100%);
+      border: 2px solid var(--blue); border-radius: var(--radius); padding: 22px 24px; box-shadow: 0 14px 36px rgba(1, 80, 230, 0.10);
+    }
+    .feat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+    .bgm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+    @media (max-width: 980px) { .feat-grid, .bgm-grid { grid-template-columns: 1fr; } }
+    .feat-card {
+      background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 15px;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .feat-card.primary-mix { border-color: var(--blue); box-shadow: 0 6px 20px rgba(1,80,230,.08); }
+    .feat-card h4 { margin: 0; font-size: 14.5px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .feat-card p { margin: 0; font-size: 12.5px; color: var(--muted); }
+    .dl-link { font-size: 12px; color: var(--blue); text-decoration: none; font-weight: 600; }
+    .dl-link:hover { text-decoration: underline; }
+
     /* Visual anchor strip: watch the 3D characters while listening */
     .stage-panel {
       margin-top: 22px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
@@ -177,6 +194,64 @@
       <a class="btn" href="../IP%E6%AF%8D%E7%89%88%E9%AA%8C%E6%94%B6%E6%80%BB%E8%A7%88.html">← 返回 IP 母版总览</a>
     </div>
   </header>
+
+  <section class="featured-v2">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+      <div>
+        <span class="tag" style="background:var(--blue);color:#fff;">⭐ 最新定调 · 版本 2 快节奏参考风 + 专属原创 BGM</span>
+        <h2 style="margin:8px 0 4px;font-size:20px;">版本 2 声线（灵动少女 × 清亮少年猫）× 5.2–5.8 字/秒科普节奏 + 原创 BGM</h2>
+        <p style="margin:0;color:var(--muted);font-size:13.5px;">完全对齐参考音频的爽快语速与动画插话节奏（原生语速无人工变速），搭配 2 首 Google Lyria 3.5 纯器乐原创 BGM（<code>-16.2 LUFS</code> 侧链闪避混音，可直接用于正式成片）。</p>
+      </div>
+    </div>
+
+    <div class="feat-grid">
+      <div class="feat-card primary-mix">
+        <h4><span>🔥 成片混音 A（主推 · 120 BPM Funky Jazz-Pop）</span><span class="dur">44.6s</span></h4>
+        <p>最贴合你参考音频律动：明亮电钢琴 + 弹跳 Slap Bass + 脆爽轻鼓，说话时自动侧链闪避，停顿处律动托起。</p>
+        <audio controls preload="metadata" src="audio/mp3/V2_ref_mix_BGM_A.mp3"></audio>
+        <div><a class="dl-link" href="audio/mp3/V2_ref_mix_BGM_A.mp3" download>⬇ 下载混音 A (MP3)</a></div>
+      </div>
+
+      <div class="feat-card">
+        <h4><span>✨ 成片混音 B（备选 · 116 BPM 电钢琴马林巴）</span><span class="dur">44.6s</span></h4>
+        <p>更轻盈透气的潮玩设计感：温暖电钢琴 + 俏皮马林巴拨弦，中频更松弛干净，适合审美讲解与轻松开场。</p>
+        <audio controls preload="metadata" src="audio/mp3/V2_ref_mix_BGM_B.mp3"></audio>
+        <div><a class="dl-link" href="audio/mp3/V2_ref_mix_BGM_B.mp3" download>⬇ 下载混音 B (MP3)</a></div>
+      </div>
+
+      <div class="feat-card">
+        <h4><span>🎙️ 纯人声干声版（无 BGM 细听咬字）</span><span class="dur">42.0s</span></h4>
+        <p>版本 2 女孩（<code>voice_2gnoeehup3nt</code>）× 粉猫（<code>voice_ewkp6efng9b8</code>）0.16s 紧凑切话，零译制腔。</p>
+        <audio controls preload="metadata" src="audio/mp3/V2_ref_dialogue_dry.mp3"></audio>
+        <div><a class="dl-link" href="audio/mp3/V2_ref_dialogue_dry.mp3" download>⬇ 下载纯人声干声 (MP3)</a></div>
+      </div>
+    </div>
+
+    <div class="bgm-grid">
+      <div class="feat-card">
+        <h4><span>🎵 完整纯器乐原曲 · BGM-A（120 BPM 都市放克爵士科普）</span><span class="dur">2m58s</span></h4>
+        <p>前 17 秒轻快铃琴铺垫，00:17 起切入主律动（可直接从 00:17 截取无缝循环做视频主配乐）。</p>
+        <audio controls preload="metadata" src="audio/mp3/BGM_A_FunkyJazzPop_120bpm_full.mp3"></audio>
+        <div><a class="dl-link" href="audio/mp3/BGM_A_FunkyJazzPop_120bpm_full.mp3" download>⬇ 下载完整 3 分钟纯 BGM-A (MP3)</a></div>
+      </div>
+      <div class="feat-card">
+        <h4><span>🎵 完整纯器乐原曲 · BGM-B（116 BPM 奇思电钢琴马林巴）</span><span class="dur">2m47s</span></h4>
+        <p>前 15 秒灵动开场，00:16 起进入轻快设计感主段落，适合偏视觉对比与柔和科普段。</p>
+        <audio controls preload="metadata" src="audio/mp3/BGM_B_PlayfulMarimba_116bpm_full.mp3"></audio>
+        <div><a class="dl-link" href="audio/mp3/BGM_B_PlayfulMarimba_116bpm_full.mp3" download>⬇ 下载完整 2分47秒纯 BGM-B (MP3)</a></div>
+      </div>
+    </div>
+
+    <details style="margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:13px;">
+      <summary style="cursor:pointer;font-weight:700;color:var(--ink);">展开查看 44 秒试听逐字稿（4 轮双人快节奏对白）</summary>
+      <div style="margin-top:8px;">
+        <div class="line"><span class="spk g">蓝毛线女孩（00:00–00:13）：</span>「为什么同一张手机照片，别人发出去高级得像杂志封面，你一加字就秒变小区通知？到底是字体不对、配色太土，还是版式根本没留呼吸感？今天三十秒，带你直接看懂背后的核心逻辑。」</div>
+        <div class="line"><span class="spk c">粉猫（00:13–00:19）：</span>「等等，不就是改个字的位置嘛，换两厘米真能有这么大差别吗？我怎么有点不信呢！」</div>
+        <div class="line"><span class="spk g">蓝毛线女孩（00:20–00:35）：</span>「还真有！人的视线扫过一张封面，其实只有零点三秒的耐心。你把标题贴在画面正中间，字就会跟主体疯狂抢戏；可只要顺着光影把标题往下挪两厘米，再压暗一点底色，主体瞬间就跳出来了！」</div>
+        <div class="line"><span class="spk c">粉猫（00:35–00:42）：</span>「噢，原来不是照片拍得不行，是字把画面堵死了！行吧，这波确实有点东西，快拿下一张图试试！」</div>
+      </div>
+    </details>
+  </section>
 
   <section class="stage-panel">
     <div class="video-box">
