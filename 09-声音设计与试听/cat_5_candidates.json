@@ -1,0 +1,62 @@
+[
+  {
+    "id": "M1",
+    "name": "M1 · 炸毛傲娇小奶凶（高亮灵动少年感）",
+    "short": "高亮清甜 · 俏皮跳脱",
+    "desc": "偏高音清亮轻盈的二次元少年音，带点炸毛小奶凶和嘴硬可爱，节奏跳跃，最贴近参考音频里灵动插话角色的男版气质。",
+    "voice_id": "voice_3nuz9z7ly1o2",
+    "solo_mp3": "M1_cat_solo.mp3",
+    "solo_dur": 14.6,
+    "duo_mp3": "M1_duo_BGM_A.mp3",
+    "duo_dur": 44.85,
+    "cps": 4.91
+  },
+  {
+    "id": "M2",
+    "name": "M2 · 冷面毒舌清冽男二（高冷帅哥反差）",
+    "short": "清冽中音 · 淡定冷吐槽",
+    "desc": "干净冷峻的国漫高冷男二中音，把酷哥灵魂塞进热粉大毛球；语速利落却情绪极克制，靠“面无表情快嘴吐槽”制造高级反差。",
+    "voice_id": "voice_bd4x6ijqni0m",
+    "solo_mp3": "M2_cat_solo.mp3",
+    "solo_dur": 17.29,
+    "duo_mp3": "M2_duo_BGM_A.mp3",
+    "duo_dur": 47.54,
+    "cps": 4.13
+  },
+  {
+    "id": "M3",
+    "name": "M3 · 慵懒痞帅松弛哥们（微哑贱萌吐槽）",
+    "short": "微哑松弛 · 口语幽默",
+    "desc": "带一点轻松烟嗓颗粒感与漫不经心的冷幽默（银魂快嘴吐槽风），口语化极强，像混熟了的毒舌老友，B站/抖音观众缘极佳。",
+    "voice_id": "voice_byyxdb3931zo",
+    "solo_mp3": "M3_cat_solo.mp3",
+    "solo_dur": 18.39,
+    "duo_mp3": "M3_duo_BGM_A.mp3",
+    "duo_dur": 48.64,
+    "cps": 3.88
+  },
+  {
+    "id": "M4",
+    "name": "M4 · 元气阳光清脆话痨（明朗综艺拉扯）",
+    "short": "清脆明朗 · 情绪饱满",
+    "desc": "自带笑意的阳光清脆男高音，惊呼与恍然大悟的情绪张力最足，和女孩的理性科普形成超爽快双人脱口秀/轻漫日常互动感。",
+    "voice_id": "voice_2xw8l8d1h0a6",
+    "solo_mp3": "M4_cat_solo.mp3",
+    "solo_dur": 13.87,
+    "duo_mp3": "M4_duo_BGM_A.mp3",
+    "duo_dur": 44.12,
+    "cps": 5.18
+  },
+  {
+    "id": "M5",
+    "name": "M5 · 极速反差低音炮萌叔（厚嗓快嘴萌）",
+    "short": "磁性低音炮 · 反差快嘴",
+    "desc": "把低沉磁性大叔嗓拉到与参考音频同频的快节奏——“厚重电影感低音炮用超快语速傲娇吐槽”，配上热粉死鱼眼大毛球笑点爆炸。",
+    "voice_id": "voice_qtm7trlimrka",
+    "solo_mp3": "M5_cat_solo.mp3",
+    "solo_dur": 14.29,
+    "duo_mp3": "M5_duo_BGM_A.mp3",
+    "duo_dur": 44.55,
+    "cps": 5.02
+  }
+]

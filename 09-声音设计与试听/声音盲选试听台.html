@@ -51,6 +51,26 @@
     .btn.primary:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
     .btn.active-blind { background: var(--pink); color: #fff; border-color: var(--pink); }
 
+    .cat5-panel {
+      margin-top: 22px; background: linear-gradient(135deg, #FFFFFF 0%, #FFF3F9 55%, #F2F7FF 100%);
+      border: 2px solid var(--pink); border-radius: var(--radius); padding: 22px 24px; box-shadow: 0 14px 36px rgba(252, 77, 162, 0.12);
+    }
+    .cat5-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px; }
+    @media (max-width: 1020px) { .cat5-grid { grid-template-columns: 1fr; } }
+    .cat5-card {
+      background: #fff; border: 1.5px solid var(--line); border-radius: 14px; padding: 15px 16px;
+      display: flex; flex-direction: column; gap: 10px; transition: .18s ease;
+    }
+    .cat5-card.playing { border-color: var(--pink); box-shadow: 0 10px 26px rgba(252, 77, 162, 0.16); }
+    .cat5-card h4 { margin: 4px 0 2px; font-size: 15px; line-height: 1.3; }
+    .cat5-card p { margin: 0; font-size: 12.5px; color: var(--muted); }
+    .cat5-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .cat5-pick-btn {
+      margin-top: auto; border: 1px solid var(--pink); background: var(--pink-soft); color: var(--pink);
+      border-radius: 10px; padding: 7px 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    .cat5-pick-btn:hover { background: var(--pink); color: #fff; }
+
     .featured-v2 {
       margin-top: 22px; background: linear-gradient(135deg, #FFFFFF 0%, #F4F8FF 58%, #FFF4FA 100%);
       border: 2px solid var(--blue); border-radius: var(--radius); padding: 22px 24px; box-shadow: 0 14px 36px rgba(1, 80, 230, 0.10);
@@ -194,6 +214,145 @@
       <a class="btn" href="../IP%E6%AF%8D%E7%89%88%E9%AA%8C%E6%94%B6%E6%80%BB%E8%A7%88.html">← 返回 IP 母版总览</a>
     </div>
   </header>
+
+  <section class="cat5-panel">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+      <div>
+        <span class="tag hot" style="background:var(--pink);color:#fff;">🩷 粉猫男声 5 选 1 专场 · 女声已锁定版本 2（voice_2gnoeehup3nt）</span>
+        <h2 style="margin:8px 0 4px;font-size:21px;">5 版不同二次元风格的粉猫男声对比（M1–M5 + 原版 V2 对照）</h2>
+        <p style="margin:0;color:var(--muted);font-size:13.5px;">每张卡都配了 <strong>14 秒纯粉猫快听版</strong>（快速刷一遍选声线）和 <strong>44 秒搭版本 2 女声 + BGM-A 完整混音版</strong>（听真实合体成片感），支持开启右上角「盲听模式」盲选。</p>
+      </div>
+      <span id="cat5Toast" class="copy-toast"></span>
+    </div>
+
+    <div class="cat5-grid">
+      <article class="cat5-card card" data-plan="M1">
+        <div class="cat5-meta">
+          <span class="tag hot blind-hide">M1 · 高亮小奶凶</span>
+          <span class="tag alt blind-title-show">粉猫候选 M1</span>
+          <span class="vid-code blind-hide">voice_3nuz9z7ly1o2</span>
+          <span class="dur" style="margin-left:auto;">4.9 字/秒</span>
+        </div>
+        <h4 class="blind-hide">M1｜炸毛傲娇小奶凶（高亮灵动少年感）</h4>
+        <h4 class="blind-title-show">盲听粉猫 M1</h4>
+        <p class="blind-hide">偏高音清甜灵动，带点小奶凶和嘴硬可爱，最贴近你参考音频里跳脱插话角色的男版质感。</p>
+        <div class="track">
+          <div class="track-title"><span>⚡ 纯粉猫快听（两句吐槽）</span><span class="dur">14.6s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/M1_cat_solo.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-title"><span>🔥 搭定稿女声 + BGM-A 混音</span><span class="dur">44.9s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/M1_duo_BGM_A.mp3"></audio>
+        </div>
+        <button class="cat5-pick-btn" data-pick="M1｜炸毛傲娇小奶凶 (voice_3nuz9z7ly1o2)" type="button">✅ 选 M1（复制结论）</button>
+      </article>
+
+      <article class="cat5-card card" data-plan="M2">
+        <div class="cat5-meta">
+          <span class="tag blind-hide">M2 · 高冷帅哥反差</span>
+          <span class="tag alt blind-title-show">粉猫候选 M2</span>
+          <span class="vid-code blind-hide">voice_bd4x6ijqni0m</span>
+          <span class="dur" style="margin-left:auto;">4.1 字/秒</span>
+        </div>
+        <h4 class="blind-hide">M2｜冷面毒舌清冽男二（酷哥进粉毛球）</h4>
+        <h4 class="blind-title-show">盲听粉猫 M2</h4>
+        <p class="blind-hide">干净清冽的国漫高冷男二中音，情绪克制带轻冷笑，和热粉大毛球+死鱼眼形成高级灵魂反差。</p>
+        <div class="track">
+          <div class="track-title"><span>⚡ 纯粉猫快听（两句吐槽）</span><span class="dur">17.3s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/M2_cat_solo.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-title"><span>🔥 搭定稿女声 + BGM-A 混音</span><span class="dur">47.5s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/M2_duo_BGM_A.mp3"></audio>
+        </div>
+        <button class="cat5-pick-btn" data-pick="M2｜冷面毒舌清冽男二 (voice_bd4x6ijqni0m)" type="button">✅ 选 M2（复制结论）</button>
+      </article>
+
+      <article class="cat5-card card" data-plan="M3">
+        <div class="cat5-meta">
+          <span class="tag alt blind-hide">M3 · 慵懒痞帅松弛</span>
+          <span class="tag alt blind-title-show">粉猫候选 M3</span>
+          <span class="vid-code blind-hide">voice_byyxdb3931zo</span>
+          <span class="dur" style="margin-left:auto;">3.9 字/秒</span>
+        </div>
+        <h4 class="blind-hide">M3｜慵懒痞帅松弛哥们（微哑口语吐槽）</h4>
+        <h4 class="blind-title-show">盲听粉猫 M3</h4>
+        <p class="blind-hide">带轻松颗粒感与自然儿化音笑意（银魂式松弛吐槽风），口语最自然、像混熟的毒舌老友。</p>
+        <div class="track">
+          <div class="track-title"><span>⚡ 纯粉猫快听（两句吐槽）</span><span class="dur">18.4s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/M3_cat_solo.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-title"><span>🔥 搭定稿女声 + BGM-A 混音</span><span class="dur">48.6s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/M3_duo_BGM_A.mp3"></audio>
+        </div>
+        <button class="cat5-pick-btn" data-pick="M3｜慵懒痞帅松弛哥们 (voice_byyxdb3931zo)" type="button">✅ 选 M3（复制结论）</button>
+      </article>
+
+      <article class="cat5-card card" data-plan="M4">
+        <div class="cat5-meta">
+          <span class="tag hot blind-hide">M4 · 元气阳光清脆</span>
+          <span class="tag alt blind-title-show">粉猫候选 M4</span>
+          <span class="vid-code blind-hide">voice_2xw8l8d1h0a6</span>
+          <span class="dur" style="margin-left:auto;">5.2 字/秒</span>
+        </div>
+        <h4 class="blind-hide">M4｜元气阳光清脆话痨（明朗综艺拉扯）</h4>
+        <h4 class="blind-title-show">盲听粉猫 M4</h4>
+        <p class="blind-hide">自带笑意的阳光清脆男高音，反应夸张有趣、语速最爽快，和女孩的科普形成极强双人火花。</p>
+        <div class="track">
+          <div class="track-title"><span>⚡ 纯粉猫快听（两句吐槽）</span><span class="dur">13.9s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/M4_cat_solo.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-title"><span>🔥 搭定稿女声 + BGM-A 混音</span><span class="dur">44.1s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/M4_duo_BGM_A.mp3"></audio>
+        </div>
+        <button class="cat5-pick-btn" data-pick="M4｜元气阳光清脆话痨 (voice_2xw8l8d1h0a6)" type="button">✅ 选 M4（复制结论）</button>
+      </article>
+
+      <article class="cat5-card card" data-plan="M5">
+        <div class="cat5-meta">
+          <span class="tag blind-hide">M5 · 快嘴低音炮萌叔</span>
+          <span class="tag alt blind-title-show">粉猫候选 M5</span>
+          <span class="vid-code blind-hide">voice_qtm7trlimrka</span>
+          <span class="dur" style="margin-left:auto;">5.0 字/秒</span>
+        </div>
+        <h4 class="blind-hide">M5｜极速反差低音炮萌叔（厚嗓快嘴萌）</h4>
+        <h4 class="blind-title-show">盲听粉猫 M5</h4>
+        <p class="blind-hide">电影级磁性低音炮却以 5 字/秒极速傲娇吐槽——粉色毛球配厚嗓快嘴，前 3 秒记忆点拉满。</p>
+        <div class="track">
+          <div class="track-title"><span>⚡ 纯粉猫快听（两句吐槽）</span><span class="dur">14.3s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/M5_cat_solo.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-title"><span>🔥 搭定稿女声 + BGM-A 混音</span><span class="dur">44.6s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/M5_duo_BGM_A.mp3"></audio>
+        </div>
+        <button class="cat5-pick-btn" data-pick="M5｜极速反差低音炮萌叔 (voice_qtm7trlimrka)" type="button">✅ 选 M5（复制结论）</button>
+      </article>
+
+      <article class="cat5-card card" data-plan="V2Orig" style="background:#FAFBFD;">
+        <div class="cat5-meta">
+          <span class="tag alt blind-hide">基准对照 · 原版 V2 男</span>
+          <span class="tag alt blind-title-show">粉猫候选 V2原版</span>
+          <span class="vid-code blind-hide">voice_ewkp6efng9b8</span>
+          <span class="dur" style="margin-left:auto;">5.0 字/秒</span>
+        </div>
+        <h4 class="blind-hide">原版 V2｜清亮傲娇少年猫（上一版对照）</h4>
+        <h4 class="blind-title-show">盲听粉猫 V2 原版</h4>
+        <p class="blind-hide">留作横向基准，方便你直接对比上面 5 个新捏男声与上一版 V2 谁更贴粉猫气质。</p>
+        <div class="track">
+          <div class="track-title"><span>🔥 搭定稿女声 + BGM-A 混音</span><span class="dur">44.6s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/V2_ref_mix_BGM_A.mp3"></audio>
+        </div>
+        <div class="track">
+          <div class="track-title"><span>✨ 搭定稿女声 + BGM-B 混音</span><span class="dur">44.6s</span></div>
+          <audio controls preload="metadata" src="audio/mp3/V2_ref_mix_BGM_B.mp3"></audio>
+        </div>
+        <button class="cat5-pick-btn" data-pick="原版 V2｜清亮傲娇少年猫 (voice_ewkp6efng9b8)" type="button">✅ 仍选原版 V2（复制结论）</button>
+      </article>
+    </div>
+  </section>
 
   <section class="featured-v2">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
@@ -498,6 +657,20 @@
 
   Array.from(pickGirl.options).forEach(o => { o.dataset.full = o.textContent; });
   Array.from(pickCat.options).forEach(o => { o.dataset.full = o.textContent; });
+
+  document.querySelectorAll('.cat5-pick-btn').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const msg = `【守住你的好奇心 · 双 IP 终选定音】\n- 蓝毛线女孩（已定稿）：版本 2 灵动少女 (voice_2gnoeehup3nt)\n- 粉猫男声（终选）：${btn.dataset.pick}`;
+      const toast = document.getElementById('cat5Toast');
+      try {
+        await navigator.clipboard.writeText(msg);
+        if (toast) toast.textContent = `✓ 已复制：${btn.dataset.pick}`;
+      } catch {
+        window.prompt('请手动复制选音结论：', msg);
+      }
+      setTimeout(() => { if (toast) toast.textContent = ''; }, 3500);
+    });
+  });
 
   copyPickBtn.addEventListener('click', async () => {
     const gTxt = pickGirl.options[pickGirl.selectedIndex].dataset.full;
